@@ -665,3 +665,256 @@ CUESTIONARIO
     font-size: 0.78rem;       /* Texto más pequeño */
     margin-top: var(--s16);   /* Mejor separación respecto al párrafo */
 }
+
+/* =====================================================
+LISTA DE ARTÍCULOS
+===================================================== */
+.hero-articulos {
+    min-height: 85vh;
+    background: linear-gradient(rgba(40, 42, 65, 0.25), rgba(40, 42, 65, 0.35)),
+                url('../imagenes/articulos-header.webp') center / cover no-repeat;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 40px 40px;
+}
+
+#lista-articulos-head {
+    flex: 1;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--s48) var(--s40) var(--s72);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: var(--s24);
+}
+
+#lista-articulos-head h1 {
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    line-height: 1.05;
+    color: var(--white);
+}
+
+#lista-articulos-head p {
+    max-width: 620px;
+    font-size: 1rem;
+    color: var(--white);
+    line-height: 1.6;
+}
+
+/* Botones de categorías en el hero */
+.categorias-nav {
+    margin-top: var(--s16);
+}
+
+.categoria-item a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 170px;
+    padding: 12px 28px;
+    border-radius: 999px;
+    background-color: var(--white);
+    color: var(--black-blue);
+    font-family: var(--font-principal);
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    box-shadow: 0 4px 12px rgba(40, 42, 65, 0.25);
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.categoria-item a:hover {
+    background-color: var(--black-blue);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+/* Secciones por categoría */
+.categoria-articulos {
+    scroll-margin-top: 32px;
+}
+
+.categoria-articulos h2 {
+    text-align: center;
+    color: var(--white);
+    margin-bottom: var(--s40);
+    background: linear-gradient(45deg, #e8be8a, #802912cb,#e8be8a);
+    border-radius: 40px;
+}
+
+/* Grilla de 4 columnas como en el diseño */
+.articulos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--s24);
+}
+
+/* Tarjetas individuales con tu malla de colores */
+.articulo-card {
+    padding: var(--s24);
+    border-radius: 28px;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--s16);
+    background-color: var(--c1);
+    background-color:rgb(207, 207, 207) ;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.articulo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(30, 62, 89, 0.2);
+}
+
+.articulo-card h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.3;
+}
+
+.articulo-card p {
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.92);
+    flex: 1;
+}
+
+.articulo-card .btn {
+    align-self: center;
+    padding: 8px 20px;
+    font-size: 0.75rem;
+    margin-top: var(--s8);
+}
+
+/* Responsive para la grilla de artículos */
+@media (max-width: 1024px) {
+    .articulos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .articulos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================================
+NÚMEROS DE APOYO
+===================================================== */
+.hero-apoyo {
+    min-height: 85vh;
+    background: linear-gradient(rgba(40, 42, 65, 0.25), rgba(40, 42, 65, 0.35)),
+                url('../imagenes/mas_informacion-inicio.webp') center / cover no-repeat;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 40px 40px;
+}
+
+#numeros-apoyo-head {
+    flex: 1;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--s48) var(--s40) var(--s72);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: var(--s24);
+}
+
+#numeros-apoyo-head h1 {
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    line-height: 1.05;
+    color: var(--white);
+}
+
+#numeros-apoyo-head p {
+    max-width: 620px;
+    font-size: 1rem;
+    color: var(--white);
+    line-height: 1.6;
+}
+
+/* Secciones por categoría */
+.categoria-apoyo {
+    scroll-margin-top: 32px;
+}
+
+.categoria-apoyo h2 {
+    text-align: center;
+    color: var(--black-blue);
+    margin-bottom: var(--s40);
+}
+
+/* Grilla de 4 columnas */
+.apoyo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--s24);
+}
+
+/* Tarjetas de contacto con tu malla de colores */
+.contacto-card {
+    padding: var(--s24);
+    border-radius: 28px;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--s16);
+    background-color: var(--c1);
+    background-color: rgb(207, 207, 207);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contacto-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(30, 62, 89, 0.2);
+}
+
+.contacto-card h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.3;
+}
+
+.contacto-card p {
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.92);
+    flex: 1;
+}
+
+.contacto-card .btn {
+    align-self: center;
+    padding: 8px 20px;
+    font-size: 0.75rem;
+    margin-top: var(--s8);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .apoyo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .apoyo-grid {
+        grid-template-columns: 1fr;
+    }
+}
