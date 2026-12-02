@@ -5,125 +5,136 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Cuestionario de reflexión sobre salud mental, autoimagen y emociones alrededor del ejercicio en Punto Cero.">
     <title>Cuestionario de Salud Mental | Punto Cero</title>
-    <link rel="stylesheet" href="/assets/css/estilos.css">
+    <link rel="stylesheet" href="../../../assets/css/estilos.css">
 </head>
 
 <body>
-    <header class="site-header">
-        <a href="../../../index.html" class="site-logo">Punto Cero</a>
+    <div class="hero-cuestionario-salud-mental">
+        <header class="site-header">
+            <nav class="main-navigation" aria-label="Navegación principal">
+                <ul class="main-menu">
+                    <li class="menu-item">
+                        <a href="../../../index.html#informacion">Información</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../index.html" aria-current="page">Cuestionario</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../../articulos-lista/index.html">Artículos</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="/pages/mas-informacion/index.html">Números de Apoyo</a>
+                    </li>
+                </ul>
+            </nav>
 
-        <nav class="main-navigation" aria-label="Navegación principal">
-            <ul class="main-menu">
-                <li class="menu-item">
-                    <a href="../../../index.html#informacion">Información</a>
-                </li>
-                <li class="menu-item">
-                    <a href="../index.html" aria-current="page">Cuestionario</a>
-                </li>
-                <li class="menu-item">
-                    <a href="../../articulos-lista/index.html">Artículos</a>
-                </li>
-                <li class="menu-item">
-                    <a href="../../mas-informacion/numeros-de-apoyo/index.html">Números de Apoyo</a>
-                </li>
-            </ul>
-        </nav>
-    </header>
+            <a href="../../../index.html" class="site-logo">Punto Cero</a>
+        </header>
 
-    <main class="site-main">
         <section id="cuestionario-intro">
             <h1>Salud Mental</h1>
             <p>Explora tus emociones, pensamientos y niveles de ansiedad en torno a tu rutina física. Responde con honestidad, sin juicios ni respuestas correctas.</p>
-            <a href="#cuestionario-salud-mental" class="btn btn-primary">Empezar cuestionario</a>
+            <a href="#cuestionario-salud-mental" class="btn">Iniciar</a>
         </section>
+    </div>
 
+    <main class="site-main cuestionario-contenido">
         <section id="cuestionario-salud-mental" class="cuestionario-salud-mental">
-            <h2>Preguntas de reflexión</h2>
+            <h2 class="sr-only">Preguntas de reflexión</h2>
 
             <form id="form-salud-mental">
                 <fieldset class="pregunta">
                     <legend>Pregunta 1</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Qué pasa por tu mente cuando te miras al espejo antes o después de entrenar?</h3>
+                    <p>Observa el diálogo interno con el que te hablas respecto a tu cuerpo.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-1" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-1" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-1" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-1" value="1" required> Me trato con respeto y calma</label></li>
+                        <li><label><input type="radio" name="pregunta-1" value="2"> A veces me critico o comparo</label></li>
+                        <li><label><input type="radio" name="pregunta-1" value="3"> Siento rechazo o frustración</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 2</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Cómo influye el ejercicio en tus niveles de ansiedad durante la semana?</h3>
+                    <p>Reflexiona sobre si el movimiento te ayuda a regularte o te genera más tensión.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-2" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-2" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-2" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-2" value="1" required> Me calma y despeja la mente</label></li>
+                        <li><label><input type="radio" name="pregunta-2" value="2"> Depende de cuánto rinda</label></li>
+                        <li><label><input type="radio" name="pregunta-2" value="3"> Aumenta mi presión mental</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 3</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>Cuando ves cuerpos o rutinas en redes sociales, ¿cómo te sientes contigo?</h3>
+                    <p>Identifica cómo impacta el contenido que consumes en tu autoimagen.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-3" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-3" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-3" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-3" value="1" required> No afecta mi tranquilidad</label></li>
+                        <li><label><input type="radio" name="pregunta-3" value="2"> Me comparo de vez en cuando</label></li>
+                        <li><label><input type="radio" name="pregunta-3" value="3"> Me siento insuficiente o mal</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 4</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Sientes que tu valor personal depende de cómo luce tu cuerpo o cuánto entrenas?</h3>
+                    <p>Evalúa si asocias tu autoestima con tu rendimiento físico o apariencia.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-4" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-4" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-4" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-4" value="1" required> No, soy mucho más que eso</label></li>
+                        <li><label><input type="radio" name="pregunta-4" value="2"> A veces lo dudo un poco</label></li>
+                        <li><label><input type="radio" name="pregunta-4" value="3"> Sí, siento que valgo por eso</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 5</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>En días de mucho estrés emocional, ¿cómo usas la actividad física?</h3>
+                    <p>Nota si buscas aliviar tu mente o evadir emociones difíciles a través del cansancio.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-5" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-5" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-5" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-5" value="1" required> Como un respiro consciente</label></li>
+                        <li><label><input type="radio" name="pregunta-5" value="2"> Para distraerme un rato</label></li>
+                        <li><label><input type="radio" name="pregunta-5" value="3"> Para agotarme y no pensar</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 6</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Te permites expresar vulnerabilidad o pedir ayuda cuando te sientes abrumado?</h3>
+                    <p>Piensa en cómo gestionas el cansancio emocional fuera del entorno deportivo.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-6" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-6" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-6" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-6" value="1" required> Sí, lo hablo con confianza</label></li>
+                        <li><label><input type="radio" name="pregunta-6" value="2"> Me cuesta, pero lo intento</label></li>
+                        <li><label><input type="radio" name="pregunta-6" value="3"> Me lo guardo todo en silencio</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 7</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>En general, ¿cómo describirías tu bienestar emocional en esta etapa de tu vida?</h3>
+                    <p>Haz una pausa honesta para reconocer cómo te sientes por dentro hoy.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-7" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-7" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-7" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-7" value="1" required> Estable y en equilibrio</label></li>
+                        <li><label><input type="radio" name="pregunta-7" value="2"> Con altibajos frecuentes</label></li>
+                        <li><label><input type="radio" name="pregunta-7" value="3"> Saturado o agotado</label></li>
                     </ul>
                 </fieldset>
 
-                <button type="submit" class="btn btn-primary">Ver resultado</button>
+                <div class="form-submit-wrap">
+                    <button type="submit" class="btn btn-dark">Ver resultado</button>
+                </div>
             </form>
         </section>
 
         <section id="resultado" aria-live="polite">
             <h2>Resultado</h2>
-            <h3>Es posible que...</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis distinctio ea perspiciatis aut laboriosam possimus veritatis vero, quos aspernatur laudantium tempora cupiditate ipsam totam fugit hic, iure saepe consequatur earum.</p>
+            <h3 id="resultado-titulo">Completa las preguntas para conocer tu reflexión</h3>
+            <p id="resultado-descripcion">Responde las 7 preguntas anteriores y presiona «Ver resultado» para obtener una lectura personalizada sobre tu vínculo actual con tus emociones, tu autoimagen y tu bienestar mental.</p>
 
             <div class="resultado-acciones">
-                <a href="../index.html" class="btn btn-primary">Volver a cuestionarios</a>
-                <a href="../../articulos-lista/index.html" class="btn btn-primary">Leer artículos</a>
-                <a href="../../mas-informacion/numeros-de-apoyo/index.html" class="btn btn-primary">Ver números de apoyo</a>
+                <a href="../index.html" class="btn">Cuestionarios</a>
+                <a href="../../articulos-lista/index.html" class="btn">Artículos</a>
+                <a href="../../mas-informacion/index.html" class="btn">Números de apoyo</a>
             </div>
         </section>
     </main>
@@ -131,5 +142,48 @@
     <footer class="site-footer">
         <p>&copy; 2026 Nicole Hernández. Todos los derechos reservados.</p>
     </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const form = document.getElementById("form-salud-mental");
+            const radios = form.querySelectorAll('input[type="radio"]');
+
+            radios.forEach(radio => {
+                radio.addEventListener("change", () => {
+                    const grupo = form.querySelectorAll(`input[name="${radio.name}"]`);
+                    grupo.forEach(item => item.closest("label").classList.remove("seleccionada"));
+                    radio.closest("label").classList.add("seleccionada");
+                });
+            });
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                let puntaje = 0;
+                for (let i = 1; i <= 7; i++) {
+                    const seleccionada = form.querySelector(`input[name="pregunta-${i}"]:checked`);
+                    if (seleccionada) {
+                        puntaje += Number(seleccionada.value);
+                    }
+                }
+
+                const tituloEl = document.getElementById("resultado-titulo");
+                const descEl = document.getElementById("resultado-descripcion");
+
+                if (puntaje <= 10) {
+                    tituloEl.textContent = "Cultivas un vínculo amable con tu mente y tu cuerpo";
+                    descEl.textContent = "Tus respuestas muestran una relación equilibrada con tu autoimagen y tus emociones. Utilizas el movimiento como un apoyo para tu salud mental sin que defina tu valor personal ni alimente la autocrítica. Sigue cuidando ese espacio interno con compasión.";
+                } else if (puntaje <= 16) {
+                    tituloEl.textContent = "Es posible que la autoexigencia esté pesando en tu mente";
+                    descEl.textContent = "Aunque encuentras momentos de calma, la comparación o la presión por rendir empiezan a generar ruido emocional. Bajarle el ritmo a la autocrítica y hablar de cómo te sientes puede ayudarte a recuperar ligereza.";
+                } else {
+                    tituloEl.textContent = "Tu bienestar emocional pide una pausa y acompañamiento";
+                    descEl.textContent = "Tus respuestas reflejan saturación, autocrítica constante o una carga emocional que el ejercicio por sí solo no alcanza a sostener. No tienes que atravesar esto en soledad: explorar nuestros artículos de salud mental o contactar a un especialista en Números de Apoyo puede ser un gran primer paso.";
+                }
+
+                document.getElementById("resultado").scrollIntoView({ behavior: "smooth" });
+            });
+        });
+    </script>
 </body>
 </html>

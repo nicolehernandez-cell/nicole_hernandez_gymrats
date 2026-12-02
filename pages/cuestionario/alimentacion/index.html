@@ -5,125 +5,136 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Cuestionario de reflexión sobre tu relación con la alimentación y el ejercicio en Punto Cero.">
     <title>Cuestionario de Alimentación | Punto Cero</title>
-    <link rel="stylesheet" href="/assets/css/estilos.css">
+    <link rel="stylesheet" href="../../../assets/css/estilos.css">
 </head>
 
 <body>
-    <header class="site-header">
-        <a href="../../../index.html" class="site-logo">Punto Cero</a>
+    <div class="hero-cuestionario-alimentacion">
+        <header class="site-header">
+            <nav class="main-navigation" aria-label="Navegación principal">
+                <ul class="main-menu">
+                    <li class="menu-item">
+                        <a href="../../../index.html#informacion">Información</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../index.html" aria-current="page">Cuestionario</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../../articulos-lista/index.html">Artículos</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../../mas-informacion/numeros-de-apoyo/index.html">Números de Apoyo</a>
+                    </li>
+                </ul>
+            </nav>
 
-        <nav class="main-navigation" aria-label="Navegación principal">
-            <ul class="main-menu">
-                <li class="menu-item">
-                    <a href="../../../index.html#informacion">Información</a>
-                </li>
-                <li class="menu-item">
-                    <a href="../index.html" aria-current="page">Cuestionario</a>
-                </li>
-                <li class="menu-item">
-                    <a href="../../articulos-lista/index.html">Artículos</a>
-                </li>
-                <li class="menu-item">
-                    <a href="../../mas-informacion/numeros-de-apoyo/index.html">Números de Apoyo</a>
-                </li>
-            </ul>
-        </nav>
-    </header>
+            <a href="../../../index.html" class="site-logo">Punto Cero</a>
+        </header>
 
-    <main class="site-main">
         <section id="cuestionario-intro">
             <h1>Alimentación</h1>
             <p>Explora cómo te relacionas con la comida alrededor de tu entrenamiento. Responde con honestidad, sin juicios ni respuestas correctas.</p>
-            <a href="#cuestionario-alimentacion" class="btn btn-primary">Empezar cuestionario</a>
+            <a href="#cuestionario-alimentacion" class="btn">Iniciar</a>
         </section>
+    </div>
 
+    <main class="site-main cuestionario-contenido">
         <section id="cuestionario-alimentacion" class="cuestionario-alimentacion">
-            <h2>Preguntas de reflexión</h2>
+            <h2 class="sr-only">Preguntas de reflexión</h2>
 
             <form id="form-alimentacion">
                 <fieldset class="pregunta">
                     <legend>Pregunta 1</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Cómo decides qué comer en los días que entrenas?</h3>
+                    <p>Piensa en tu rutina habitual antes y después de realizar actividad física.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-1" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-1" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-1" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-1" value="1" required> Escucho mi hambre</label></li>
+                        <li><label><input type="radio" name="pregunta-1" value="2"> Sigo reglas estrictas</label></li>
+                        <li><label><input type="radio" name="pregunta-1" value="3"> Restrinjo para compensar</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 2</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Sientes que debes entrenar para "ganarte" lo que comes?</h3>
+                    <p>Observa si usas el movimiento físico como una moneda de cambio frente a la comida.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-2" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-2" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-2" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-2" value="1" required> Casi nunca</label></li>
+                        <li><label><input type="radio" name="pregunta-2" value="2"> A veces, tras excesos</label></li>
+                        <li><label><input type="radio" name="pregunta-2" value="3"> Frecuentemente</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 3</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Qué ocurre cuando surge una comida fuera de tu plan habitual?</h3>
+                    <p>Reflexiona sobre tu reacción emocional ante reuniones, salidas o comidas espontáneas.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-3" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-3" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-3" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-3" value="1" required> La disfruto sin culpa</label></li>
+                        <li><label><input type="radio" name="pregunta-3" value="2"> Me cuesta, pero me adapto</label></li>
+                        <li><label><input type="radio" name="pregunta-3" value="3"> Me genera ansiedad</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 4</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Cómo clasificas los alimentos que consumes en tu día a día?</h3>
+                    <p>Identifica qué etiquetas mentales acompañan tus decisiones a la hora de comer.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-4" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-4" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-4" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-4" value="1" required> Nutrición y disfrute</label></li>
+                        <li><label><input type="radio" name="pregunta-4" value="2"> "Buenos" y "prohibidos"</label></li>
+                        <li><label><input type="radio" name="pregunta-4" value="3"> Cuento cada caloría</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 5</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>Cuando tienes hambre fuera de horario, ¿cómo reaccionas?</h3>
+                    <p>Nota cómo respondes cuando tu cuerpo pide energía en momentos no previstos.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-5" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-5" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-5" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-5" value="1" required> Como algo para nutrirme</label></li>
+                        <li><label><input type="radio" name="pregunta-5" value="2"> Dudo si debería esperar</label></li>
+                        <li><label><input type="radio" name="pregunta-5" value="3"> Ignoro el hambre</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 6</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>En los días de descanso físico, ¿cambia tu forma de comer?</h3>
+                    <p>Evalúa si permites que tu cuerpo se recupere con normalidad cuando no haces ejercicio.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-6" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-6" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-6" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-6" value="1" required> No, como con normalidad</label></li>
+                        <li><label><input type="radio" name="pregunta-6" value="2"> Reduzco mis porciones</label></li>
+                        <li><label><input type="radio" name="pregunta-6" value="3"> Siento que no lo merezco</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 7</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Cuánto espacio mental ocupa pensar en comida o peso en tu semana?</h3>
+                    <p>Considera cuánta energía diaria destinas a vigilar lo que comes o cómo luces.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-7" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-7" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-7" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-7" value="1" required> Poco, fluye natural</label></li>
+                        <li><label><input type="radio" name="pregunta-7" value="2"> Varios momentos al día</label></li>
+                        <li><label><input type="radio" name="pregunta-7" value="3"> Ocupa casi toda mi mente</label></li>
                     </ul>
                 </fieldset>
 
-                <button type="submit" class="btn btn-primary">Ver resultado</button>
+                <div class="form-submit-wrap">
+                    <button type="submit" class="btn btn-dark">Ver resultado</button>
+                </div>
             </form>
         </section>
 
         <section id="resultado" aria-live="polite">
             <h2>Resultado</h2>
-            <h3>Es posible que...</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis distinctio ea perspiciatis aut laboriosam possimus veritatis vero, quos aspernatur laudantium tempora cupiditate ipsam totam fugit hic, iure saepe consequatur earum.</p>
+            <h3 id="resultado-titulo">Completa las preguntas para conocer tu reflexión</h3>
+            <p id="resultado-descripcion">Responde las 7 preguntas anteriores y presiona «Ver resultado» para obtener una lectura personalizada sobre tu vínculo actual con la alimentación y el movimiento.</p>
 
             <div class="resultado-acciones">
-                <a href="../index.html" class="btn btn-primary">Volver a cuestionarios</a>
-                <a href="../../articulos-lista/index.html" class="btn btn-primary">Leer artículos</a>
-                <a href="../../mas-informacion/numeros-de-apoyo/index.html" class="btn btn-primary">Ver números de apoyo</a>
+                <a href="../index.html" class="btn">Cuestionarios</a>
+                <a href="../../articulos-lista/index.html" class="btn">Artículos</a>
+                <a href="/pages/mas-informacion/index.html" class="btn">Números de apoyo</a>
             </div>
         </section>
     </main>
@@ -131,5 +142,50 @@
     <footer class="site-footer">
         <p>&copy; 2026 Nicole Hernández. Todos los derechos reservados.</p>
     </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const form = document.getElementById("form-alimentacion");
+            const radios = form.querySelectorAll('input[type="radio"]');
+
+            // Resalta visualmente la opción seleccionada
+            radios.forEach(radio => {
+                radio.addEventListener("change", () => {
+                    const grupo = form.querySelectorAll(`input[name="${radio.name}"]`);
+                    grupo.forEach(item => item.closest("label").classList.remove("seleccionada"));
+                    radio.closest("label").classList.add("seleccionada");
+                });
+            });
+
+            // Calcula el resultado al enviar
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                let puntaje = 0;
+                for (let i = 1; i <= 7; i++) {
+                    const seleccionada = form.querySelector(`input[name="pregunta-${i}"]:checked`);
+                    if (seleccionada) {
+                        puntaje += Number(seleccionada.value);
+                    }
+                }
+
+                const tituloEl = document.getElementById("resultado-titulo");
+                const descEl = document.getElementById("resultado-descripcion");
+
+                if (puntaje <= 10) {
+                    tituloEl.textContent = "Tu alimentación te acompaña con flexibilidad";
+                    descEl.textContent = "Mantienes una relación equilibrada entre lo que comes y cómo te mueves. Escuchas las señales de tu cuerpo sin convertir la comida en un castigo ni en una recompensa condicionada al ejercicio. Sigue cultivando esa escucha amable y recuerda que el bienestar también incluye disfrutar sin culpa.";
+                } else if (puntaje <= 16) {
+                    tituloEl.textContent = "Es posible que estés entrando en zona de rigidez";
+                    descEl.textContent = "Aunque buscas cuidar tu salud, algunas reglas sobre la comida o el entrenamiento empiezan a generar tensión mental. Cuando comer fuera de lo planeado produce incomodidad, conviene hacer una pausa y revisar si tu rutina está sosteniendo tu bienestar o exigiéndote de más.";
+                } else {
+                    tituloEl.textContent = "La alimentación se ha vuelto una fuente de exigencia";
+                    descEl.textContent = "Tus respuestas reflejan culpa frecuente, compensación con el ejercicio o un monitoreo constante sobre lo que comes. No tienes que cargar con esto en soledad: explorar lecturas sobre alimentación sin culpa o conversar con un profesional de la salud puede ayudarte a recuperar tranquilidad.";
+                }
+
+                document.getElementById("resultado").scrollIntoView({ behavior: "smooth" });
+            });
+        });
+    </script>
 </body>
 </html>

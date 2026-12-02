@@ -5,125 +5,136 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Cuestionario de reflexión sobre tu relación con el entrenamiento y el descanso en Punto Cero.">
     <title>Cuestionario de Ejercicio | Punto Cero</title>
-    <link rel="stylesheet" href="/assets/css/estilos.css">
+    <link rel="stylesheet" href="../../../assets/css/estilos.css">
 </head>
 
 <body>
-    <header class="site-header">
-        <a href="../../../index.html" class="site-logo">Punto Cero</a>
+    <div class="hero-cuestionario-ejercicio">
+        <header class="site-header">
+            <nav class="main-navigation" aria-label="Navegación principal">
+                <ul class="main-menu">
+                    <li class="menu-item">
+                        <a href="../../../index.html#informacion">Información</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../index.html" aria-current="page">Cuestionario</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../../articulos-lista/index.html">Artículos</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="/pages/mas-informacion/index.html">Números de Apoyo</a>
+                    </li>
+                </ul>
+            </nav>
 
-        <nav class="main-navigation" aria-label="Navegación principal">
-            <ul class="main-menu">
-                <li class="menu-item">
-                    <a href="../../../index.html#informacion">Información</a>
-                </li>
-                <li class="menu-item">
-                    <a href="../index.html" aria-current="page">Cuestionario</a>
-                </li>
-                <li class="menu-item">
-                    <a href="../../articulos-lista/index.html">Artículos</a>
-                </li>
-                <li class="menu-item">
-                    <a href="../../mas-informacion/numeros-de-apoyo/index.html">Números de Apoyo</a>
-                </li>
-            </ul>
-        </nav>
-    </header>
+            <a href="../../../index.html" class="site-logo">Punto Cero</a>
+        </header>
 
-    <main class="site-main">
         <section id="cuestionario-intro">
             <h1>Ejercicio</h1>
             <p>Reflexiona sobre tus hábitos de entrenamiento, el descanso y la exigencia física. Responde con honestidad, sin juicios ni respuestas correctas.</p>
-            <a href="#cuestionario-ejercicio" class="btn btn-primary">Empezar cuestionario</a>
+            <a href="#cuestionario-ejercicio" class="btn">Iniciar</a>
         </section>
+    </div>
 
+    <main class="site-main cuestionario-contenido">
         <section id="cuestionario-ejercicio" class="cuestionario-ejercicio">
-            <h2>Preguntas de reflexión</h2>
+            <h2 class="sr-only">Preguntas de reflexión</h2>
 
             <form id="form-ejercicio">
                 <fieldset class="pregunta">
                     <legend>Pregunta 1</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Con qué intención principal vas a entrenar hoy en día?</h3>
+                    <p>Observa qué motiva realmente tus sesiones de movimiento físico en tu semana.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-1" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-1" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-1" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-1" value="1" required> Despejarme y sentirme bien</label></li>
+                        <li><label><input type="radio" name="pregunta-1" value="2"> Cumplir con mi rutina</label></li>
+                        <li><label><input type="radio" name="pregunta-1" value="3"> Compensar o castigar mi cuerpo</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 2</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>Cuando sientes cansancio físico o mental acumulado, ¿qué haces?</h3>
+                    <p>Reflexiona sobre cómo respondes cuando tu energía está baja antes de entrenar.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-2" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-2" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-2" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-2" value="1" required> Descanso o bajo la intensidad</label></li>
+                        <li><label><input type="radio" name="pregunta-2" value="2"> Entreno igual, aunque me cueste</label></li>
+                        <li><label><input type="radio" name="pregunta-2" value="3"> Me exijo el doble por culpa</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 3</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Cómo te sientes si por trabajo, estudio o imprevistos faltas a entrenar?</h3>
+                    <p>Nota qué emociones aparecen cuando no puedes cumplir con tu plan de ejercicio.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-3" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-3" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-3" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-3" value="1" required> Lo acepto con tranquilidad</label></li>
+                        <li><label><input type="radio" name="pregunta-3" value="2"> Me incomoda, pero lo suelto</label></li>
+                        <li><label><input type="radio" name="pregunta-3" value="3"> Siento culpa o ansiedad</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 4</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Respetas tus días de descanso sin intentar "compensarlos"?</h3>
+                    <p>Evalúa si permites que tu cuerpo y sistema nervioso se recuperen por completo.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-4" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-4" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-4" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-4" value="1" required> Sí, son parte del proceso</label></li>
+                        <li><label><input type="radio" name="pregunta-4" value="2"> A veces me cuesta quedarme quieto</label></li>
+                        <li><label><input type="radio" name="pregunta-4" value="3"> Siento que pierdo progreso</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 5</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>Si sientes una molestia física o dolor leve al entrenar, ¿cómo reaccionas?</h3>
+                    <p>Piensa en cómo escuchas las señales de alerta de tu cuerpo durante el esfuerzo.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-5" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-5" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-5" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-5" value="1" required> Detengo o adapto el ejercicio</label></li>
+                        <li><label><input type="radio" name="pregunta-5" value="2"> Sigo con cuidado para terminar</label></li>
+                        <li><label><input type="radio" name="pregunta-5" value="3"> Ignoro el dolor y continúo</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 6</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿Cómo te sientes al terminar la mayoría de tus entrenamientos?</h3>
+                    <p>Identifica el estado físico y emocional con el que sales de tus sesiones.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-6" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-6" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-6" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-6" value="1" required> Con calma y energía renovada</label></li>
+                        <li><label><input type="radio" name="pregunta-6" value="2"> Cansado, pero satisfecho</label></li>
+                        <li><label><input type="radio" name="pregunta-6" value="3"> Agotado o frustrado conmigo</label></li>
                     </ul>
                 </fieldset>
 
                 <fieldset class="pregunta">
                     <legend>Pregunta 7</legend>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum provident, quaerat amet iste cupiditate natus ipsa repudiandae commodi.</p>
+                    <h3>¿El ejercicio se adapta a tu vida actual o tu vida gira alrededor de él?</h3>
+                    <p>Considera si tu rutina deportiva convive en equilibrio con tus vínculos y descanso.</p>
                     <ul class="opciones-lista">
-                        <li><label><input type="radio" name="pregunta-7" value="1" required> Opción 1</label></li>
-                        <li><label><input type="radio" name="pregunta-7" value="2"> Opción 2</label></li>
-                        <li><label><input type="radio" name="pregunta-7" value="3"> Opción 3</label></li>
+                        <li><label><input type="radio" name="pregunta-7" value="1" required> Se adapta a mis tiempos</label></li>
+                        <li><label><input type="radio" name="pregunta-7" value="2"> A veces desplaza otros planes</label></li>
+                        <li><label><input type="radio" name="pregunta-7" value="3"> Todo gira en torno a entrenar</label></li>
                     </ul>
                 </fieldset>
 
-                <button type="submit" class="btn btn-primary">Ver resultado</button>
+                <div class="form-submit-wrap">
+                    <button type="submit" class="btn btn-dark">Ver resultado</button>
+                </div>
             </form>
         </section>
 
         <section id="resultado" aria-live="polite">
             <h2>Resultado</h2>
-            <h3>Es posible que...</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis distinctio ea perspiciatis aut laboriosam possimus veritatis vero, quos aspernatur laudantium tempora cupiditate ipsam totam fugit hic, iure saepe consequatur earum.</p>
+            <h3 id="resultado-titulo">Completa las preguntas para conocer tu reflexión</h3>
+            <p id="resultado-descripcion">Responde las 7 preguntas anteriores y presiona «Ver resultado» para obtener una lectura personalizada sobre tu vínculo actual con el entrenamiento y el descanso.</p>
 
             <div class="resultado-acciones">
-                <a href="../index.html" class="btn btn-primary">Volver a cuestionarios</a>
-                <a href="../../articulos-lista/index.html" class="btn btn-primary">Leer artículos</a>
-                <a href="../../mas-informacion/numeros-de-apoyo/index.html" class="btn btn-primary">Ver números de apoyo</a>
+                <a href="../index.html" class="btn">Cuestionarios</a>
+                <a href="../../articulos-lista/index.html" class="btn">Artículos</a>
+                <a href="../../mas-informacion/index.html" class="btn">Números de apoyo</a>
             </div>
         </section>
     </main>
@@ -131,5 +142,48 @@
     <footer class="site-footer">
         <p>&copy; 2026 Nicole Hernández. Todos los derechos reservados.</p>
     </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const form = document.getElementById("form-ejercicio");
+            const radios = form.querySelectorAll('input[type="radio"]');
+
+            radios.forEach(radio => {
+                radio.addEventListener("change", () => {
+                    const grupo = form.querySelectorAll(`input[name="${radio.name}"]`);
+                    grupo.forEach(item => item.closest("label").classList.remove("seleccionada"));
+                    radio.closest("label").classList.add("seleccionada");
+                });
+            });
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                let puntaje = 0;
+                for (let i = 1; i <= 7; i++) {
+                    const seleccionada = form.querySelector(`input[name="pregunta-${i}"]:checked`);
+                    if (seleccionada) {
+                        puntaje += Number(seleccionada.value);
+                    }
+                }
+
+                const tituloEl = document.getElementById("resultado-titulo");
+                const descEl = document.getElementById("resultado-descripcion");
+
+                if (puntaje <= 10) {
+                    tituloEl.textContent = "Tu entrenamiento te impulsa y regula";
+                    descEl.textContent = "Mantienes una relación saludable y flexible con el movimiento. Escuchas tus niveles de energía, respetas el descanso y utilizas el ejercicio como un espacio para liberar tensión en lugar de exigirte de más. Sigue sosteniendo ese equilibrio.";
+                } else if (puntaje <= 16) {
+                    tituloEl.textContent = "Es posible que estés entrando en autoexigencia";
+                    descEl.textContent = "Aunque disfrutas mantenerte activo, empiezan a aparecer señales de rigidez o incomodidad cuando no cumples con tu rutina al pie de la letra. Hacer pausas conscientes y flexibilizar tus expectativas te ayudará a evitar el agotamiento físico y mental.";
+                } else {
+                    tituloEl.textContent = "Tu rutina podría estar atrapándote en el desgaste";
+                    descEl.textContent = "Tus respuestas reflejan culpa al descansar, dificultad para detenerte ante el cansancio o una presión constante por rendir. El movimiento debe acompañarte, no agotarte. Te invitamos a leer nuestros artículos sobre descanso o acercarte a un profesional del directorio.";
+                }
+
+                document.getElementById("resultado").scrollIntoView({ behavior: "smooth" });
+            });
+        });
+    </script>
 </body>
 </html>

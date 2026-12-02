@@ -88,7 +88,8 @@ a {
 ===================================================== */
 .imgHead-wrapper {
     min-height: 100vh;
-    background:url('../imagenes/inicio-header.jpg') center / cover no-repeat;
+    background:linear-gradient(rgba(101, 103, 116, 0.324), rgba(100, 101, 111, 0.442)),
+                url('../imagenes/inicio-header.jpg') center / cover no-repeat;
     color: var(--black-blue);
     display: flex;
     flex-direction: column;
@@ -181,7 +182,7 @@ a {
     font-size: 16px;
     color: var(--black-blue);
     margin-bottom: 0;
-    font-weight: 200;
+    font-weight: 400;
 
 }
 
@@ -209,9 +210,6 @@ a {
     flex-wrap: wrap;
     gap: var(--s32);
     width: 100%;
-}
-.card .btn {
-    align-self: flex-end; 
 }
 
 .cards-grid {
@@ -301,7 +299,7 @@ a {
 
 #info-cuestionario > p {
     max-width: 720px;
-    margin: 0 auto var(--s56);
+    margin: 0 auto var(--s48);
     color: var(--text-muted);
     font-size: 1rem;
 }
@@ -322,8 +320,8 @@ a {
 }
 
 .steps-list img {
-    width: 56px;
-    height: 56px;
+    width: 100px;
+    height: 100px;
     object-fit: contain;
     margin-bottom: var(--s8);
 }
@@ -376,7 +374,7 @@ a {
 #cuestionario .btn,
 #articulos .btn,
 #numeros-de-apoyo .btn {
-    align-self: flex-start;
+    align-self: center;
 }
 
 /* Degradado desordenado: Cuestionario */
@@ -414,32 +412,6 @@ a {
     max-width: 680px;
 }
 
-/* Degradado desordenado: Cuestionario */
-#cuestionario {
-    background-image:
-        radial-gradient(at 85% 20%, var(--c2) 0px, transparent 55%),
-        radial-gradient(at 15% 80%, var(--c3) 0px, transparent 55%),
-        radial-gradient(at 70% 85%, var(--c3) 0px, transparent 50%),
-        radial-gradient(at 20% 15%, var(--c1) 0px, transparent 55%);
-}
-
-/* Degradado desordenado: Artículos */
-#articulos {
-    background-image:
-        radial-gradient(at 20% 25%, var(--c2) 0px, transparent 55%),
-        radial-gradient(at 85% 75%, var(--c3) 0px, transparent 55%),
-        radial-gradient(at 75% 15%, var(--c3) 0px, transparent 50%),
-        radial-gradient(at 25% 85%, var(--c1) 0px, transparent 55%);
-}
-
-/* Degradado desordenado: Números de Apoyo */
-#numeros-de-apoyo {
-    background-image:
-        radial-gradient(at 80% 80%, var(--c2) 0px, transparent 55%),
-        radial-gradient(at 20% 20%, var(--c3) 0px, transparent 55%),
-        radial-gradient(at 85% 20%, var(--c1) 0px, transparent 50%),
-        radial-gradient(at 35% 85%, var(--c3) 0px, transparent 55%);
-}
 @media (max-width: 900px) {
     #cuestionario,
     #articulos,
@@ -466,9 +438,9 @@ CUESTIONARIO
 ===================================================================*/
 
 .hero-cuestionario {
-    min-height: 100vh;
+    min-height: 85vh;
     background: linear-gradient(rgba(40, 42, 65, 0.25), rgba(40, 42, 65, 0.35)),
-                url('../imagenes/cuestionario-header.jpg') center / cover no-repeat;
+                url('../imagenes/cuestionario-header.webp') center / cover no-repeat;
     color: var(--white);
     display: flex;
     flex-direction: column;
@@ -483,9 +455,9 @@ CUESTIONARIO
     padding: var(--s48) var(--s40) var(--s72);
     display: flex;
     flex-direction: column;
-    justify-content: left;
-    align-items: left;
-    text-align: left;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
     gap: var(--s24);
 }
 
@@ -518,15 +490,15 @@ CUESTIONARIO
 
 /* Botones oscuros del hero */
 .btn-dark {
-    background-color: var(--black-blue);
-    color: var(--white);
+    background-color: var(--white);
+    color: var(--black-blue);
     min-width: 180px;
     box-shadow: 0 4px 12px rgba(40, 42, 65, 0.25);
 }
 
 .btn-dark:hover {
-    background-color: var(--white);
-    color: var(--black-blue);
+    background-color: var(--black-blue);
+    color: var(--white);
     transform: translateY(-2px);
 }
 
@@ -587,7 +559,7 @@ CUESTIONARIO
 #numeros-de-apoyo .btn,
 #articulos-link .btn,
 #numeros-de-apoyo-link .btn {
-    align-self: flex-start;
+    align-self: center;
 }
 
 #articulos,
@@ -660,7 +632,7 @@ CUESTIONARIO
     }
 }
 #cuestionario-head .btn {
-    align-self: flex-start;   /* Lo ubica al lado izquierdo */
+    align-self: center;   /* Lo ubica al centro */
     padding: 9px 24px;        /* Más compacto */
     font-size: 0.78rem;       /* Texto más pequeño */
     margin-top: var(--s16);   /* Mejor separación respecto al párrafo */
@@ -751,7 +723,7 @@ LISTA DE ARTÍCULOS
 /* Grilla de 4 columnas como en el diseño */
 .articulos-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: var(--s24);
 }
 
@@ -764,8 +736,7 @@ LISTA DE ARTÍCULOS
     flex-direction: column;
     justify-content: space-between;
     gap: var(--s16);
-    background-color: var(--c1);
-    background-color:rgb(207, 207, 207) ;
+    background-color:rgb(233, 234, 237);
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -777,14 +748,14 @@ LISTA DE ARTÍCULOS
 .articulo-card h3 {
     font-size: 1.15rem;
     font-weight: 700;
-    color: var(--white);
+    color: var(--black-blue);
     line-height: 1.3;
 }
 
 .articulo-card p {
     font-size: 0.82rem;
     line-height: 1.55;
-    color: rgba(255, 255, 255, 0.92);
+    color: var(--black-blue);
     flex: 1;
 }
 
@@ -855,18 +826,21 @@ NÚMEROS DE APOYO
 
 .categoria-apoyo h2 {
     text-align: center;
-    color: var(--black-blue);
+    color: var(--white);
     margin-bottom: var(--s40);
+    background: linear-gradient(45deg, #204359,#42708C,#204359);
+    border-radius: 40px;
+    box-shadow: #282A41;
 }
 
-/* Grilla de 4 columnas */
+/* Grilla de 3 columnas */
 .apoyo-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: var(--s24);
 }
 
-/* Tarjetas de contacto con tu malla de colores */
+/* Tarjetas de contacto */
 .contacto-card {
     padding: var(--s24);
     border-radius: 28px;
@@ -876,7 +850,7 @@ NÚMEROS DE APOYO
     justify-content: space-between;
     gap: var(--s16);
     background-color: var(--c1);
-    background-color: rgb(207, 207, 207);
+    background-color: rgb(233, 234, 237);
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -888,14 +862,14 @@ NÚMEROS DE APOYO
 .contacto-card h3 {
     font-size: 1.15rem;
     font-weight: 700;
-    color: var(--white);
+    color: var(--black-blue);
     line-height: 1.3;
 }
 
 .contacto-card p {
     font-size: 0.82rem;
     line-height: 1.55;
-    color: rgba(255, 255, 255, 0.92);
+    color:var(--black-blue);
     flex: 1;
 }
 
@@ -905,7 +879,139 @@ NÚMEROS DE APOYO
     font-size: 0.75rem;
     margin-top: var(--s8);
 }
+/* Botones lado a lado en las tarjetas de Números de Apoyo */
+.contacto-card-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: var(--s8);
+    margin-top: var(--s8);
+}
 
+.contacto-card-acciones .btn {
+    margin-top: 0;
+    padding: 8px 14px;
+    font-size: 0.72rem;
+    min-width: auto;
+}
+
+/* =====================================================
+PERFIL DEL PROFESIONAL
+===================================================== */
+.hero-profesional-detalle {
+    min-height: 55vh;
+    background: linear-gradient(rgba(226, 226, 236, 0.312), rgba(212, 210, 230, 0.198)),
+                url('../imagenes/apoyo.webp') center / cover no-repeat;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 40px 40px;
+}
+
+#profesional-head {
+    flex: 1;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--s40) var(--s40) var(--s56);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: var(--s16);
+}
+
+.profesional-categoria {
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 999px;
+    background-color: var(--black-blue);
+    color: var(--white);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+#profesional-head h1 {
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.1;
+    color: var(--white);
+}
+
+.profesional-especialidad {
+    font-size: 1.05rem;
+    color: var(--white);
+}
+
+.profesional-perfil {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: var(--s48);
+    align-items: start;
+}
+
+.profesional-media img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 28px;
+    background-color: #d9d9d9;
+}
+
+.profesional-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s16);
+    color: var(--black-blue);
+}
+
+.profesional-info h2 {
+    font-size: 1.75rem;
+    color: var(--black-blue);
+}
+
+.profesional-info h3 {
+    font-size: 1.15rem;
+    margin-top: var(--s8);
+    color: var(--black-blue);
+}
+
+.profesional-info p,
+.profesional-info li {
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.profesional-info ul {
+    padding-left: var(--s24);
+    list-style: disc;
+    display: flex;
+    flex-direction: column;
+    gap: var(--s8);
+}
+
+.profesional-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s16);
+    margin-top: var(--s16);
+}
+
+@media (max-width: 768px) {
+    .profesional-perfil {
+        grid-template-columns: 1fr;
+    }
+
+    .profesional-media {
+        max-width: 280px;
+        margin: 0 auto;
+    }
+}
 /* Responsive */
 @media (max-width: 1024px) {
     .apoyo-grid {
@@ -916,5 +1022,844 @@ NÚMEROS DE APOYO
 @media (max-width: 640px) {
     .apoyo-grid {
         grid-template-columns: 1fr;
+    }
+}
+/* =====================================================
+   PÁGINA: DETALLE DE ARTÍCULO
+===================================================== */
+.hero-articulo-detalle {
+    min-height: 75vh;
+    background: linear-gradient(rgba(67, 32, 32, 0.395), rgba(46, 25, 25, 0.404)),
+    url('/assets/imagenes/articulos-header2.jpg') ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 40px 40px;
+}
+
+#articulo-head {
+    flex: 1;
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: var(--s40) var(--s40) var(--s56);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#articulo-titulo {
+    font-size: clamp(2.4rem, 5.2vw, 4.2rem);
+    line-height: 1.08;
+    font-weight: 700;
+    color: var(--white);
+    text-align: left;
+}
+
+.articulo-subtitulo {
+    font-size: clamp(1.1rem, 2vw, 1.45rem);
+    font-weight: 600;
+    color: var(--white);
+    margin-top: var(--s8);
+    text-align: left;
+}
+
+/* Caja translúcida del resumen */
+.articulo-resumen-box {
+    margin-top: var(--s24);
+    padding: 28px 36px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.articulo-resumen-box p {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: var(--white);
+}
+
+/* Bloque del autor alineado a la derecha */
+.articulo-autor {
+    margin-top: var(--s24);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: var(--s16);
+}
+
+#articulo-autor-nombre {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--white);
+}
+
+#articulo-autor-foto {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #d9d9d9;
+    flex-shrink: 0;
+}
+
+/* Contenedor principal del cuerpo del artículo */
+.detalle-articulo {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: var(--s72) var(--s40);
+    display: flex;
+    flex-direction: column;
+    gap: var(--s72);
+    color: var(--black-blue);
+}
+
+/* Primera parte: Título centrado + Imagen izquierda / Texto derecha */
+.bloque-primera-parte h2 {
+    text-align: center;
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--black-blue);
+    max-width: 720px;
+    margin: 0 auto var(--s48);
+}
+
+.parte1-contenido {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: var(--s48);
+    align-items: start;
+}
+
+.parte1-media img {
+    width: 100%;
+    aspect-ratio: 4 / 4.3;
+    object-fit: cover;
+    border-radius: 28px;
+    background-color: #d9d9d9;
+    display: block;
+}
+
+.parte1-texto p {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    margin-bottom: var(--s16);
+}
+
+.parte1-texto ul {
+    list-style: disc;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--s8);
+}
+
+.parte1-texto li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Detalles extras: Bloque de ancho completo */
+.bloque-detalles-extras {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s16);
+}
+
+.bloque-detalles-extras h2 {
+    font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+    font-weight: 500;
+    line-height: 1.25;
+    color: var(--black-blue);
+    margin-bottom: var(--s8);
+}
+
+.bloque-detalles-extras p {
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.bloque-detalles-extras ul {
+    list-style: disc;
+    padding-left: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--s8);
+}
+
+.bloque-detalles-extras li {
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+/* Cierre: Texto izquierda / Imagen derecha */
+.bloque-cierre {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--s48);
+    align-items: center;
+}
+
+.cierre-texto h2 {
+    font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+    font-weight: 500;
+    line-height: 1.25;
+    color: var(--black-blue);
+    margin-bottom: var(--s24);
+}
+
+.cierre-texto p {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    margin-bottom: var(--s16);
+}
+
+.cierre-media img {
+    width: 100%;
+    aspect-ratio: 4 / 4.3;
+    object-fit: cover;
+    border-radius: 28px;
+    background-color: #d9d9d9;
+    display: block;
+}
+
+/* Artículos relacionados (3 tarjetas inferiores) */
+.bloque-relacionados {
+    margin-top: var(--s16);
+}
+
+.relacionados-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--s24);
+}
+
+.relacionado-card {
+    background-color: var(--white);
+    border: 1.5px solid rgba(40, 42, 65, 0.25);
+    border-radius: 28px;
+    padding: var(--s24) 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s16);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.relacionado-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(40, 42, 65, 0.1);
+}
+
+.relacionado-card h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--black-blue);
+    line-height: 1.25;
+}
+
+.relacionado-card img {
+    width: 85%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 16px;
+    background-color: #d9d9d9;
+}
+
+.relacionado-card p {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--black-blue);
+    flex: 1;
+}
+
+.relacionado-card .btn {
+    background-color: #d9d9d9;
+    color: var(--black-blue);
+    padding: 8px 28px;
+    font-size: 0.78rem;
+    border-radius: 999px;
+}
+
+.relacionado-card .btn:hover {
+    background-color: var(--black-blue);
+    color: var(--white);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .parte1-contenido,
+    .bloque-cierre {
+        grid-template-columns: 1fr;
+        gap: var(--s24);
+    }
+
+    .relacionados-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    #articulo-head,
+    .detalle-articulo {
+        padding-left: var(--s24);
+        padding-right: var(--s24);
+    }
+
+    .articulo-resumen-box {
+        padding: 20px 24px;
+    }
+
+    .relacionados-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* =====================================================
+ CUESTIONARIO Alimentación/ Ejercicio/ Salud Mental
+===================================================== */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.hero-cuestionario-alimentacion {
+    min-height: 62vh;
+    background: linear-gradient(rgba(30, 62, 89, 0.25), rgba(30, 62, 89, 0.38)),
+                url('/assets/imagenes/cuestionario-header.webp') center / cover no-repeat;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 40px 40px;
+}
+
+#cuestionario-intro {
+    flex: 1;
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: var(--s48) var(--s40) var(--s72);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: var(--s24);
+}
+
+#cuestionario-intro h1 {
+    font-size: clamp(3rem, 6.5vw, 5rem);
+    line-height: 1.05;
+    font-weight: 700;
+    color: var(--white);
+}
+
+#cuestionario-intro p {
+    max-width: 480px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--white);
+}
+
+#cuestionario-intro .btn {
+    align-self: center;
+    background-color: var(--white);
+    color: var(--black-blue);
+    padding: 10px 40px;
+    font-size: 0.85rem;
+}
+
+#cuestionario-intro .btn:hover {
+    background-color: var(--black-blue);
+    color: var(--white);
+}
+
+/* Contenedor central */
+.cuestionario-contenido {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: var(--s72) var(--s24);
+    display: flex;
+    flex-direction: column;
+    gap: var(--s48);
+}
+
+#form-alimentacion {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s48);
+}
+
+/* Tarjeta azul de cada pregunta */
+fieldset.pregunta {
+    border: none;
+    margin: 0;
+    border-radius: 44px;
+    padding: var(--s56) var(--s48);
+    color: var(--white);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--s16);
+    box-shadow: 0 14px 30px rgba(30, 62, 89, 0.16);
+    background-color: #2f6fa3;
+    background-image:
+        radial-gradient(at 15% 30%, #4495c4 0px, transparent 58%),
+        radial-gradient(at 85% 25%, #374c8c 0px, transparent 60%),
+        radial-gradient(at 50% 85%, #3d7eb5 0px, transparent 60%),
+        linear-gradient(110deg, #3c8dbc 0%, #345494 100%);
+}
+
+fieldset.pregunta legend {
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: clamp(1.85rem, 3vw, 2.35rem);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: var(--s8);
+}
+
+fieldset.pregunta h3 {
+    font-size: 1.12rem;
+    font-weight: 600;
+    color: var(--white);
+    max-width: 600px;
+}
+
+fieldset.pregunta p {
+    font-size: 0.85rem;
+    line-height: 1.55;
+    max-width: 540px;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+/* Fila horizontal de 3 opciones tipo botón píldora */
+.opciones-lista {
+    list-style: none;
+    padding: 0;
+    margin: var(--s24) 0 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.opciones-lista li {
+    margin: 0;
+    display: flex;
+}
+
+.opciones-lista label {
+    position: relative;
+    width: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--white);
+    color: var(--black-blue);
+    border-radius: 999px;
+    padding: 12px 18px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.3;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.opciones-lista input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.opciones-lista label:hover,
+.opciones-lista label.seleccionada,
+.opciones-lista label:has(input[type="radio"]:checked) {
+    background-color: var(--black-blue);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.form-submit-wrap {
+    display: flex;
+    justify-content: center;
+}
+
+/* Tarjeta final de Resultado */
+#resultado {
+    --c1: #4077a3;
+    --c1-1: #8fc2e1;
+    --c2: #f59157;
+    --c2-2: #fcad90;
+    --c3: #1E3E59;
+    border-radius: 44px;
+    padding: var(--s56) var(--s48);
+    color: var(--white);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--s16);
+    box-shadow: 0 14px 30px rgba(40, 42, 65, 0.2);
+    background-color: #3a4659;
+    background-image:
+        radial-gradient(at 15% 20%, var(--c2) 0px, transparent 50%),
+        radial-gradient(at 35% 45%, var(--c2-2) 0px, transparent 45%),
+        radial-gradient(at 85% 75%, var(--c3) 0px, transparent 55%),
+        radial-gradient(at 75% 15%, var(--c1-1) 0px, transparent 55%),
+        radial-gradient(at 20% 85%, var(--c1) 0px, transparent 50%);
+}
+@media (max-width: 820px) {
+    .opciones-lista {
+        grid-template-columns: 1fr;
+        gap: var(--s16);
+    }
+}
+
+#resultado h2 {
+    font-size: clamp(1.95rem, 3.2vw, 2.5rem);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.15;
+}
+
+#resultado h3 {
+    font-size: 1.12rem;
+    font-weight: 600;
+    color: var(--white);
+}
+
+#resultado p {
+    font-size: 0.85rem;
+    line-height: 1.65;
+    max-width: 600px;
+    color: var(--white);
+    margin-top: var(--s8);
+}
+
+.resultado-acciones {
+    margin-top: var(--s24);
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: var(--s24);
+}
+
+.resultado-acciones .btn {
+    background-color: var(--white);
+    color: var(--black-blue);
+    padding: 10px 24px;
+    min-width: 165px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    border-radius: 999px;
+}
+
+.resultado-acciones .btn:hover {
+    background-color: var(--white);
+    color: var(--black-blue);
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    #cuestionario-intro {
+        padding: var(--s40) var(--s24) var(--s48);
+    }
+
+    .cuestionario-contenido {
+        padding: var(--s48) var(--s16);
+        gap: var(--s24);
+    }
+
+    #form-alimentacion {
+        gap: var(--s24);
+    }
+
+    fieldset.pregunta,
+    #resultado {
+        padding: 32px var(--s24);
+        border-radius: 32px;
+    }
+
+    .opciones-lista,
+    .resultado-acciones {
+        flex-direction: column;
+        gap: var(--s16);
+    }
+
+    .opciones-lista li,
+    .opciones-lista label,
+    .resultado-acciones .btn {
+        width: 100%;
+    }
+}
+/* Extensión de estilos para Cuestionario de Ejercicio */
+.hero-cuestionario-ejercicio {
+    min-height: 62vh;
+    background: linear-gradient(rgba(30, 62, 89, 0.25), rgba(30, 62, 89, 0.38)),
+                url('../imagenes/cuestionario-header.webp') center / cover no-repeat;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 40px 40px;
+}
+
+#form-ejercicio {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s48);
+}
+
+@media (max-width: 640px) {
+    #form-ejercicio {
+        gap: var(--s24);
+    }
+}
+/* Extensión de estilos para Cuestionario de Salud Mental */
+.hero-cuestionario-salud-mental {
+    min-height: 62vh;
+    background: linear-gradient(rgba(30, 62, 89, 0.25), rgba(30, 62, 89, 0.38)),
+                url('../imagenes/cuestionario-header.webp') center / cover no-repeat;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 40px 40px;
+}
+
+#form-salud-mental {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s48);
+}
+
+@media (max-width: 640px) {
+    #form-salud-mental {
+        gap: var(--s24);
+    }
+}
+/* Evita palabras sueltas en títulos y subtítulos */
+h1, h2, h3, .articulo-subtitulo {
+    text-wrap: balance;
+}
+
+/* Evita que quede una última palabra sola al final de párrafos y listas */
+p, li {
+    text-wrap: pretty;
+}
+/* Imagen superior en las tarjetas de la lista de artículos */
+.articulo-card {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.articulo-card-img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    background-color: #d9d9d9;
+    display: block;
+}
+
+.articulo-card-body {
+    padding: var(--s24);
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: var(--s16);
+}
+
+.articulo-card-body p {
+    flex: 1;
+}
+
+.articulo-card-body .btn {
+    align-self: center;
+    margin-top: var(--s8);
+}
+/* =====================================================
+   ANIMACIÓN HOVER: TARJETAS DE INICIO Y CUESTIONARIO
+===================================================== */
+#cuestionario,
+#articulos,
+#numeros-de-apoyo,
+#seleccionar-cuestionario,
+#articulos-link,
+#numeros-de-apoyo-link {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Mantiene títulos, textos y botones siempre encima del degradado */
+#cuestionario > *,
+#articulos > *,
+#numeros-de-apoyo > *,
+#seleccionar-cuestionario > *,
+#articulos-link > *,
+#numeros-de-apoyo-link > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Capa base del degradado animado */
+#cuestionario::before,
+#articulos::before,
+#numeros-de-apoyo::before,
+#seleccionar-cuestionario::before,
+#articulos-link::before,
+#numeros-de-apoyo-link::before {
+    content: "";
+    position: absolute;
+    inset: -35%;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Paleta azul animada para "¿Qué es lo que quieres tratar?" */
+#seleccionar-cuestionario::before {
+    background-color: #155a96;
+    background-image:
+        radial-gradient(at 20% 25%, #5ba4d6 0px, transparent 52%),
+        radial-gradient(at 80% 25%, #0b4172 0px, transparent 55%),
+        radial-gradient(at 75% 80%, #247ec2 0px, transparent 58%),
+        radial-gradient(at 25% 80%, #10497d 0px, transparent 55%);
+}
+
+/* Paleta animada de Cuestionario (Inicio) */
+#cuestionario::before {
+    background-color: #26547c;
+    background-image:
+        radial-gradient(at 25% 25%, #e49762 0px, transparent 52%),
+        radial-gradient(at 80% 30%, #4d94c4 0px, transparent 55%),
+        radial-gradient(at 75% 80%, #1a3d5c 0px, transparent 58%),
+        radial-gradient(at 20% 80%, #89bce0 0px, transparent 55%);
+}
+
+/* Paleta animada de Artículos */
+#articulos::before,
+#articulos-link::before {
+    background-color: #26547c;
+    background-image:
+        radial-gradient(at 75% 30%, #e49762 0px, transparent 52%),
+        radial-gradient(at 25% 35%, #7fb3d8 0px, transparent 55%),
+        radial-gradient(at 25% 80%, #1d466b 0px, transparent 58%),
+        radial-gradient(at 80% 80%, #376d99 0px, transparent 55%);
+}
+
+/* Paleta animada de Números de Apoyo */
+#numeros-de-apoyo::before,
+#numeros-de-apoyo-link::before {
+    background-color: #26547c;
+    background-image:
+        radial-gradient(at 30% 75%, #e49762 0px, transparent 52%),
+        radial-gradient(at 25% 25%, #7fb3d8 0px, transparent 55%),
+        radial-gradient(at 80% 30%, #1d466b 0px, transparent 58%),
+        radial-gradient(at 75% 75%, #376d99 0px, transparent 55%);
+}
+
+/* Activación al pasar el cursor */
+#cuestionario:hover,
+#articulos:hover,
+#numeros-de-apoyo:hover,
+#seleccionar-cuestionario:hover,
+#articulos-link:hover,
+#numeros-de-apoyo-link:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(26, 61, 92, 0.22);
+}
+
+#cuestionario:hover::before,
+#articulos:hover::before,
+#numeros-de-apoyo:hover::before,
+#seleccionar-cuestionario:hover::before,
+#articulos-link:hover::before,
+#numeros-de-apoyo-link:hover::before {
+    opacity: 1;
+    animation: fluirDegradado 4.5s ease-in-out infinite alternate;
+}
+
+@keyframes fluirDegradado {
+    0% {
+        transform: translate(-4%, -4%) rotate(0deg) scale(1.05);
+    }
+    50% {
+        transform: translate(5%, 3%) rotate(6deg) scale(1.12);
+    }
+    100% {
+        transform: translate(-2%, 6%) rotate(-5deg) scale(1.08);
+    }
+}
+/* =====================================================
+   CARRUSEL CON FLECHAS EN ARTÍCULOS RELACIONADOS
+===================================================== */
+.relacionados-carrusel {
+    display: flex;
+    align-items: center;
+    gap: var(--s16);
+}
+
+.relacionados-carrusel .relacionados-grid {
+    flex: 1;
+}
+
+.btn-carrusel {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(40, 42, 65, 0.25);
+    background-color: var(--white);
+    color: var(--black-blue);
+    font-size: 1.15rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-carrusel:hover {
+    background-color: var(--black-blue);
+    color: var(--white);
+    border-color: var(--black-blue);
+    transform: scale(1.06);
+}
+
+@media (max-width: 640px) {
+    .relacionados-carrusel {
+        position: relative;
+        gap: var(--s8);
+    }
+
+    .btn-carrusel {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
     }
 }

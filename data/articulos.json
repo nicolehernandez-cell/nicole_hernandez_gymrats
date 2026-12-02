@@ -1,0 +1,1168 @@
+{
+  "articulos": [
+    {
+      "id": "entrenar-para-soltar-la-cabeza",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "titulo": "Entrenar para soltar la cabeza:",
+      "imagenHero": "../../assets/imagenes/articulos/articulo2-img2.webp",
+      "imagenCard": "../../assets/imagenes/articulos/articulo2-img2.webp",
+      "subtitulo": "El gimnasio como regulador emocional a los veintitantos",
+      "resumenCorto": "Cambiar el enfoque —pasar de entrenar para castigar el cuerpo a entrenar para regular la mente— transforma por completo la relación con el movimiento.",
+      "resumen": "Llegar a los 27 tiene una belleza particular. Entre las exigencias laborales, las decisiones sobre el futuro y la sensación constante de tener demasiadas pestañas abiertas en el cerebro, el cansancio ya no es solo físico: es mental. Durante años nos vendieron el gimnasio bajo la lógica del castigo y la estética extrema, pero cuando ya vives al borde del burnout, añadir el entrenamiento como una obligación más solo empeora el problema. Cambiar el enfoque —pasar de entrenar para castigar el cuerpo a entrenar para regular la mente— transforma por completo la relación con el movimiento.",
+      "autor": {
+        "nombre": "Mario Alcazar",
+        "foto": "../../assets/imagenes/articulos/autores/mario-alcazar.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "La ciencia detrás de levantar pesas para calmar la ansiedad",
+        "imagen": "../../assets/imagenes/articulos/articulo2-img1.webp",
+        "parrafos": [
+          "Cuando atravesamos picos de estrés, nuestro cuerpo segrega cortisol y adrenalina. El problema de la ansiedad moderna es que activa ese sistema de alerta sin que exista un peligro físico real que requiera correr o pelear, dejando toda esa energía atrapada en el organismo.",
+          "El entrenamiento de fuerza ofrece una salida fisiológica directa para ese estado de alerta:"
+        ],
+        "puntosClave": [
+          "Anclaje al presente: A diferencia de correr en una cinta mientras la mente sigue repasando pendientes, levantar peso exige atención inmediata y presencia corporal.",
+          "Química de regulación: El esfuerzo muscular estimula la liberación de endorfinas, dopamina y BDNF, una proteína clave para la neuroplasticidad que protege contra el desgaste mental.",
+          "Aterrizaje del sistema nervioso: Completar un esfuerzo físico intenso permite que el sistema nervioso baje su nivel de activación una vez terminada la sesión."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Reglas prácticas para entrenar sin presión",
+        "introduccion": "Para que el gimnasio funcione como un espacio de descarga y no como una fuente nueva de agotamiento, conviene aplicar reglas distintas a las del fitness tradicional:",
+        "lista": [
+          "Limita el volumen: En semanas de mucho estrés laboral o emocional, una sesión de 35 a 45 minutos con 3 o 4 ejercicios bien ejecutados es suficiente.",
+          "Prioriza descansos reales: Toma entre 90 y 120 segundos entre series para permitir que tu sistema nervioso baje pulsaciones.",
+          "Aplica el entrenamiento mínimo viable: Si no tienes energía para tu rutina completa, haz una versión reducida en lugar de abandonar el hábito.",
+          "Cierra la sesión con calma: Dedica 3 minutos al final a respirar profundo antes de volver al teléfono o al trabajo."
+        ]
+      },
+      "cierre": {
+        "titulo": "Un espacio para volver a tu centro",
+        "imagen": "../../assets/imagenes/articulos/articulo2-img2.webp",
+        "parrafos": [
+          "El gimnasio deja de ser un campo de batalla contra tu propio cuerpo cuando lo entiendes como una pausa consciente. No necesitas salir exhausto en cada sesión para que el movimiento tenga valor.",
+          "Aprender a escuchar cuándo exigirte y cuándo sostenerte con suavidad es parte fundamental de construir bienestar a largo plazo."
+        ]
+      }
+    },
+    {
+      "id": "comer-sin-culpa-ni-reglas-rigidas",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "titulo": "Comer sin culpa:",
+      "subtitulo": "Cómo reconstruir una relación tranquila con la comida",
+      "imagenHero": "../../assets/imagenes/articulos/articulo3-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/articulo3-img1.webp",
+      "resumenCorto": "Dejar de etiquetar alimentos como buenos o malos reduce la ansiedad diaria y devuelve la confianza en las señales de tu cuerpo.",
+      "resumen": "Durante años nos enseñaron a dividir la comida entre lo permitido y lo prohibido, convirtiendo cada plato en un examen moral. Abandonar las reglas rígidas no significa descuidar la salud, sino aprender a escuchar las necesidades reales del organismo con curiosidad, flexibilidad y sin remordimientos.",
+      "autor": {
+        "nombre": "Rebeca Salazar",
+        "foto": "../../assets/imagenes/articulos/autores/rebeca-salazar.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Por qué la restricción genera más ansiedad",
+        "imagen": "../../assets/imagenes/articulos/articulo3-img1.webp",
+        "parrafos": [
+          "Cuando imponemos prohibiciones estrictas sobre ciertos alimentos, el cerebro activa una respuesta de escasez que aumenta el deseo hacia aquello que intentamos evitar. Este ciclo suele desembocar en episodios de descontrol seguidos de culpa, reforzando la idea errónea de que nos falta fuerza de voluntad.",
+          "En realidad, el cuerpo busca equilibrio energético y emocional. Al eliminar la etiqueta moral de los alimentos y permitirnos comer con permiso incondicional, la urgencia disminuye y vuelve la capacidad de elegir con calma lo que realmente nos sienta bien."
+        ],
+        "puntosClave": [
+          "Reconocer las señales internas de hambre física y saciedad antes y después de cada comida.",
+          "Integrar todo tipo de alimentos dentro de una rutina flexible, sin compensaciones ni castigos posteriores."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Pasos sencillos para empezar hoy",
+        "introduccion": "Pequeños cambios cotidianos para comer con mayor presencia:",
+        "lista": [
+          "Haz una pausa breve antes de comer para identificar tu nivel real de hambre y cómo te sientes emocionalmente.",
+          "Come sin distracciones frente a pantallas al menos una vez al día para notar sabores, texturas y el punto de satisfacción.",
+          "Reemplaza pensamientos de 'todo o nada' por preguntas amables como: '¿Qué necesita mi cuerpo en este momento?'."
+        ]
+      },
+      "cierre": {
+        "titulo": "Nutrirte también es cuidarte",
+        "imagen": "../../assets/imagenes/articulos/articulo3-img2.webp",
+        "parrafos": [
+          "Sanar la relación con la comida es un proceso gradual que requiere paciencia y autocompasión. Cuando dejas de luchar contra tu apetito, la alimentación vuelve a ser lo que siempre debió ser: una fuente de energía, placer y bienestar cotidiano."
+        ]
+      }
+    },
+    {
+      "id": "el-arte-del-descanso-sin-culpa",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "titulo": "Descansar sin culpa:",
+      "subtitulo": "Por qué detenerte también es parte de avanzar",
+      "imagenHero": "../../assets/imagenes/articulos/articulo4-img2.webp",
+      "imagenCard": "../../assets/imagenes/articulos/articulo4-img2.webp",
+      "resumenCorto": "En una cultura que premia estar siempre ocupado, aprender a pausar sin sentir que pierdes el tiempo es una herramienta esencial de salud mental.",
+      "resumen": "Asociar nuestro valor personal únicamente con lo que producimos nos lleva a vivir en estado de alerta permanente. Comprender que el descanso es una necesidad biológica y emocional permite recuperar claridad mental, prevenir el desgaste y sostener proyectos a largo plazo.",
+      "autor": {
+        "nombre": "Renata Casas",
+        "foto": "../../assets/imagenes/articulos/autores/renata-casas.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "La trampa de la productividad constante",
+        "imagen": "../../assets/imagenes/articulos/articulo4-img1.jpg",
+        "parrafos": [
+          "Vivimos rodeados de mensajes que celebran las jornadas interminables y convierten el tiempo libre en algo que debe justificarse o monetizarse. Como resultado, incluso cuando nos detenemos físicamente, nuestra mente sigue repasando pendientes y sintiendo incomodidad por no estar haciendo algo útil.",
+          "Sin embargo, el sistema nervioso necesita espacios reales de desconexión para procesar emociones, consolidar la memoria y restaurar la energía. Descansar no es lo opuesto a avanzar; es la base que hace posible sostener el ritmo sin quebrarnos."
+        ],
+        "puntosClave": [
+          "Distinguir entre el descanso pasivo (dormir, recostarse) y el descanso activo (caminar sin prisa, leer por placer o conversar).",
+          "Establecer límites claros con el teléfono y las notificaciones fuera del horario laboral para permitir una desconexión genuina."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Señales de que necesitas una pausa real",
+        "introduccion": "Identificar el agotamiento a tiempo evita llegar al colapso:",
+        "lista": [
+          "Dificultad para concentrarte en tareas simples o sensación de leer varias veces lo mismo sin retenerlo.",
+          "Irritabilidad constante, impaciencia o sensación de saturación ante pequeños imprevistos.",
+          "Cansancio físico persistente incluso después de haber dormido varias horas."
+        ]
+      },
+      "cierre": {
+        "titulo": "Volver a ti",
+        "imagen": "../../assets/imagenes/articulos/articulo4-img2.webp",
+        "parrafos": [
+          "Darte permiso para detenerte es un acto de respeto hacia tus propios límites. Cuando integras el descanso como parte natural de tu rutina, recuperas la calma necesaria para habitar tu vida con mayor presencia y equilibrio."
+        ]
+      }
+    },
+    {
+      "id": "hidratacion-consciente-mas-alla-del-agua",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "titulo": "Hidratación consciente:",
+      "subtitulo": "Cómo mantener tu cuerpo en equilibrio sin forzar litros innecesarios",
+      "imagenHero": "../../assets/imagenes/articulos/alimentacion1-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/alimentacion1-img1.webp",
+      "resumenCorto": "Aprender a reconocer las señales reales de sed mejora tu energía, digestión y claridad mental a lo largo del día.",
+      "resumen": "Beber agua es vital, pero hacerlo por obligación sin escuchar al cuerpo puede generar incomodidad. Descubre cómo integrar líquidos y alimentos frescos de forma natural según tu ritmo diario y el clima.",
+      "autor": {
+        "nombre": "Pablo Rojas",
+        "foto": "../../assets/imagenes/articulos/autores/pablo-rojas.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Por qué las necesidades de agua cambian cada día",
+        "imagen": "../../assets/imagenes/articulos/alimentacion1-img1.webp",
+        "parrafos": [
+          "La regla fija de los dos litros diarios no considera factores clave como la temperatura ambiental, la actividad física o el consumo de frutas y verduras. Cada organismo regula su balance hídrico de manera dinámica.",
+          "Observar señales sencillas, como el color de la orina o la sequedad en los labios, permite ajustar la ingesta de líquidos sin caer en rutinas rígidas."
+        ],
+        "puntosClave": [
+          "El 20% al 30% de la hidratación diaria proviene de alimentos ricos en agua.",
+          "Distribuir pequeños sorbos durante la jornada favorece mejor absorción que beber grandes cantidades de golpe."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Formas prácticas de sumar hidratación",
+        "introduccion": "Alternativas sencillas para variar tus fuentes de líquidos:",
+        "lista": [
+          "Infusiones naturales sin azúcar añadidas a media mañana o tarde.",
+          "Caldos ligeros de vegetales y frutas de temporada como sandía, naranja o pepino.",
+          "Tener una botella reutilizable a la vista en tu espacio de trabajo."
+        ]
+      },
+      "cierre": {
+        "titulo": "Escuchar tu sed es autocuidado",
+        "imagen": "../../assets/imagenes/articulos/alimentacion1-img2.webp",
+        "parrafos": [
+          "Mantener una hidratación constante sostiene tus funciones cognitivas y físicas sin esfuerzo. Pequeños hábitos sostenidos marcan una diferencia real en tu vitalidad."
+        ]
+      }
+    },
+    {
+      "id": "desayunos-que-sostienen-tu-energia",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "titulo": "Desayunos equilibrados:",
+      "subtitulo": "Combinaciones simples para evitar picos y caídas de energía",
+      "imagenHero": "../../assets/imagenes/articulos/alimentacion2-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/alimentacion2-img1.webp",
+      "resumenCorto": "Incluir proteínas, grasas saludables y fibra en la primera comida estabiliza tu concentración y saciedad durante toda la mañana.",
+      "resumen": "Un desayuno compuesto solo por azúcares rápidos suele provocar cansancio y hambre a las pocas horas. Aprende a armar platos prácticos en menos de diez minutos que nutran tu cuerpo desde temprano.",
+      "autor": {
+        "nombre": "Karina López",
+        "foto": "../../assets/imagenes/articulos/autores/karina-lopez.webp"
+      },
+      "primeraParte": {
+        "titulo": "El impacto de la primera comida en tu jornada",
+        "imagen": "../../assets/imagenes/articulos/alimentacion2-img1.webp",
+        "parrafos": [
+          "Tras varias horas de ayuno nocturno, el cuerpo agradece nutrientes que liberen energía de manera gradual. Combinar carbohidratos complejos con proteínas evita fluctuaciones bruscas de glucosa.",
+          "No existe una hora única para desayunar; lo importante es que, cuando decidas hacerlo, el plato aporte variedad y satisfacción real."
+        ],
+        "puntosClave": [
+          "La proteína prolonga la sensación de saciedad y reduce los antojos impulsivos.",
+          "Las grasas saludables como palta, frutos secos o semillas aportan estabilidad energética."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Ideas rápidas para mañanas ocupadas",
+        "introduccion": "Opciones versátiles que puedes adaptar a tus gustos:",
+        "lista": [
+          "Tostadas integrales con huevo revuelto, palta y semillas de sésamo.",
+          "Yogur natural con avena, fruta picada y un puñado de nueces.",
+          "Arepa o tortilla de maíz rellena de queso fresco y vegetales salteados."
+        ]
+      },
+      "cierre": {
+        "titulo": "Empezar con calma y nutrición",
+        "imagen": "../../assets/imagenes/articulos/alimentacion2-img2.webp",
+        "parrafos": [
+          "Dedicar unos minutos a preparar un desayuno completo transforma el ritmo de tu mañana y te brinda claridad para afrontar tus actividades."
+        ]
+      }
+    },
+    {
+      "id": "planificacion-semanal-de-comidas-sin-estres",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "titulo": "Organizar tu menú semanal:",
+      "subtitulo": "Cómo ahorrar tiempo y comer mejor sin cocinar todos los días",
+      "imagenHero": "../../assets/imagenes/articulos/alimentacion3-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/alimentacion3-img1.webp",
+      "resumenCorto": "Preparar bases versátiles el fin de semana elimina la fatiga de decidir qué comer cada noche.",
+      "resumen": "La falta de tiempo es una de las principales razones por las que recurrimos a opciones ultraprocesadas. Con una planificación flexible de bloques de alimentos, puedes armar comidas completas en pocos minutos.",
+      "autor": {
+        "nombre": "Ronaldo Peréz",
+        "foto": "../../assets/imagenes/articulos/autores/ronaldo-perez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "El método de componentes en lugar de recetas cerradas",
+        "imagen": "../../assets/imagenes/articulos/alimentacion3-img1.webp",
+        "parrafos": [
+          "Cocinar cinco platos distintos en un solo día resulta agotador. En cambio, dejar listos dos cereales, dos fuentes de proteína y varias verduras asadas permite combinar sabores diferentes cada día.",
+          "Este enfoque reduce el desperdicio de alimentos y te da libertad para elegir según lo que te apetezca en el momento."
+        ],
+        "puntosClave": [
+          "Compra con una lista basada en ingredientes básicos de temporada.",
+          "Almacena los alimentos en recipientes transparentes para visualizar lo que tienes disponible."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Pasos para una sesión práctica de cocina",
+        "introduccion": "Organiza tu tiempo en menos de dos horas:",
+        "lista": [
+          "Lava y desinfecta hojas verdes y vegetales apenas llegues de hacer las compras.",
+          "Hornea una bandeja grande con zanahorias, zapallo, brócoli y pimientos.",
+          "Cocina una porción extra de legumbres o granos para congelar en porciones individuales."
+        ]
+      },
+      "cierre": {
+        "titulo": "Tu cocina como aliada cotidiana",
+        "imagen": "../../assets/imagenes/articulos/alimentacion3-img2.webp",
+        "parrafos": [
+          "La organización alimentaria no busca perfección estética, sino tranquilidad mental y bienestar práctico durante toda la semana."
+        ]
+      }
+    },
+    {
+      "id": "salud-intestinal-y-microbiota-cotidiana",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "titulo": "Cuida tu microbiota:",
+      "subtitulo": "El vínculo directo entre tu digestión, inmunidad y estado de ánimo",
+      "imagenHero": "../../assets/imagenes/articulos/alimentacion4-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/alimentacion4-img1.webp",
+      "resumenCorto": "Alimentar las bacterias beneficiosas de tu intestino fortalece tus defensas y mejora tu bienestar general.",
+      "resumen": "El intestino alberga millones de microorganismos que participan en la absorción de nutrientes y en la producción de neurotransmisores. Incorporar fibra y alimentos fermentados es la forma más efectiva de protegerlos.",
+      "autor": {
+        "nombre": "Marcelo González",
+        "foto": "../../assets/imagenes/articulos/autores/marcelo-gonzalez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Diversidad vegetal: el mejor combustible intestinal",
+        "imagen": "../../assets/imagenes/articulos/alimentacion4-img1.webp",
+        "parrafos": [
+          "Cada especie bacteriana se alimenta de distintos tipos de fibra prebiótica. Por ello, variar los colores y tipos de vegetales en tu plato enriquece el ecosistema intestinal.",
+          "Introducir estos cambios de forma progresiva evita molestias digestivas y permite que tu organismo se adapte con comodidad."
+        ],
+        "puntosClave": [
+          "Las legumbres, la avena, el plátano y el ajo son excelentes fuentes de prebióticos.",
+          "Los alimentos fermentados aportan microorganismos vivos que favorecen el equilibrio digestivo."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Hábitos que fortalecen tu digestión",
+        "introduccion": "Acciones diarias para apoyar tu salud intestinal:",
+        "lista": [
+          "Masticar despacio para facilitar el trabajo enzimático desde el primer bocado.",
+          "Sumar pequeñas porciones de kéfir, yogur natural o chucrut a tus comidas.",
+          "Mantener horarios relativamente regulares para favorecer el ritmo natural del intestino."
+        ]
+      },
+      "cierre": {
+        "titulo": "Bienestar que nace desde adentro",
+        "imagen": "../../assets/imagenes/articulos/alimentacion4-img2.webp",
+        "parrafos": [
+          "Cuidar tu sistema digestivo es invertir en tu energía diaria, tu claridad emocional y tu salud a largo plazo."
+        ]
+      }
+    },
+    {
+      "id": "snacks-inteligentes-entre-comidas",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "titulo": "Snacks nutritivos:",
+      "subtitulo": "Opciones prácticas para recargar energía a media tarde",
+      "imagenHero": "../../assets/imagenes/articulos/alimentacion5-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/alimentacion5-img1.webp",
+      "resumenCorto": "Elegir colaciones equilibradas evita llegar con hambre voraz a la cena y mantiene tu rendimiento estable.",
+      "resumen": "Sentir hambre entre comidas principales es completamente normal. Tener a mano combinaciones sencillas que unan fibra y proteína convierte esos momentos en una oportunidad para nutrirte.",
+      "autor": {
+        "nombre": "Salome Torres",
+        "foto": "../../assets/imagenes/articulos/autores/salome-torres.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Cómo armar una colación verdaderamente saciante",
+        "imagen": "../../assets/imagenes/articulos/alimentacion5-img1.webp",
+        "parrafos": [
+          "Comer solo una fruta o una galleta suele brindar energía breve. Cuando acompañas ese alimento con una fuente de proteína o grasa saludable, la digestión se vuelve más lenta y placentera.",
+          "Diferenciar el hambre física del aburrimiento o el estrés también ayuda a disfrutar más cada bocado."
+        ],
+        "puntosClave": [
+          "Combina siempre dos grupos de alimentos para lograr mayor saciedad.",
+          "Prepara porciones listas para llevar si pasas muchas horas fuera de casa."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Combinaciones listas en dos minutos",
+        "introduccion": "Ideas dulces y saladas para cualquier momento:",
+        "lista": [
+          "Bastones de zanahoria o apio con hummus de garbanzos.",
+          "Rodajas de manzana con crema de maní o almendras sin azúcar.",
+          "Un puñado de frutos secos junto con unos cuadritos de chocolate amargo."
+        ]
+      },
+      "cierre": {
+        "titulo": "Pequeñas pausas que nutren",
+        "imagen": "../../assets/imagenes/articulos/alimentacion5-img2.webp",
+        "parrafos": [
+          "Atender tus señales de apetito a tiempo te permite mantener el foco y disfrutar tus comidas principales con mayor calma."
+        ]
+      }
+    },
+    {
+      "id": "leer-etiquetas-nutricionales-sin-obsesion",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "titulo": "Entender las etiquetas:",
+      "subtitulo": "Guía práctica para elegir productos con criterio y sin miedo",
+      "imagenHero": "../../assets/imagenes/articulos/alimentacion6-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/alimentacion6-img1.webp",
+      "resumenCorto": "Aprender a leer la lista de ingredientes te permite tomar decisiones informadas sin caer en el conteo obsesivo.",
+      "resumen": "Los envases suelen destacar mensajes llamativos que no siempre reflejan la calidad real del alimento. Conocer tres criterios básicos te ayudará a comprar con confianza y sencillez.",
+      "autor": {
+        "nombre": "Tomás Herrera",
+        "foto": "../../assets/imagenes/articulos/autores/tomas-herrera.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "La lista de ingredientes dice más que el frente del envase",
+        "imagen": "../../assets/imagenes/articulos/alimentacion6-img1.webp",
+        "parrafos": [
+          "Los ingredientes se ordenan de mayor a menor cantidad presente en el producto. Si los primeros lugares están ocupados por alimentos reales y reconocibles, estás ante una mejor opción.",
+          "No se trata de prohibir ningún producto, sino de saber qué estás llevando a tu despensa para equilibrar tu alimentación habitual."
+        ],
+        "puntosClave": [
+          "Revisa los primeros tres ingredientes, ya que representan la base del producto.",
+          "Identifica nombres alternativos del azúcar añadido como jarabes o dextrosa."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Claves rápidas en el supermercado",
+        "introduccion": "Puntos sencillos para revisar en segundos:",
+        "lista": [
+          "Prefiere panes y cereales donde el primer ingrediente sea harina integral.",
+          "Compara el contenido de sodio y fibra entre marcas similares.",
+          "Prioriza alimentos frescos sin etiqueta siempre que sea posible."
+        ]
+      },
+      "cierre": {
+        "titulo": "Información para elegir con libertad",
+        "imagen": "../../assets/imagenes/articulos/alimentacion6-img2.webp",
+        "parrafos": [
+          "Comprender lo que compras te devuelve autonomía y tranquilidad, alejándote de modas pasajeras o miedos innecesarios."
+        ]
+      }
+    },
+    {
+      "id": "entrenamiento-de-fuerza-para-principiantes",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "titulo": "Fuerza para la vida diaria:",
+      "subtitulo": "Por qué levantar peso protege tus huesos, articulaciones y postura",
+      "imagenHero": "../../assets/imagenes/articulos/ejercicio1-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/ejercicio1-img1.webp",
+      "resumenCorto": "Trabajar la fuerza muscular no es solo estética; es una de las mejores inversiones para envejecer con autonomía.",
+      "resumen": "El entrenamiento de fuerza mejora la densidad ósea, acelera el metabolismo en reposo y previene dolores lumbares. Descubre cómo empezar desde cero usando tu propio peso corporal o cargas ligeras.",
+      "autor": {
+        "nombre": "Mateo Valdivia",
+        "foto": "../../assets/imagenes/profesionales/ejercicio/mateo-valdivia.webp"
+      },
+      "primeraParte": {
+        "titulo": "Más allá del gimnasio: beneficios funcionales reales",
+        "imagen": "../../assets/imagenes/articulos/ejercicio1-img1.webp",
+        "parrafos": [
+          "A partir de los treinta años perdemos masa muscular de manera progresiva si no la estimulamos. Entrenar fuerza dos o tres veces por semana frena este proceso y fortalece tendones y ligamentos.",
+          "Cargar bolsas, subir escaleras o mantener una buena postura frente al escritorio se vuelve mucho más sencillo cuando tus músculos están activos."
+        ],
+        "puntosClave": [
+          "Prioriza la técnica correcta antes de aumentar el peso o las repeticiones.",
+          "El músculo necesita entre 48 y 72 horas para recuperarse y fortalecerse."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Movimientos básicos para empezar hoy",
+        "introduccion": "Patrones fundamentales que trabajan todo el cuerpo:",
+        "lista": [
+          "Sentadillas asistidas con una silla para fortalecer piernas y glúteos.",
+          "Flexiones inclinadas apoyando las manos sobre una mesa o pared.",
+          "Remo con banda elástica para activar la espalda y mejorar la postura."
+        ]
+      },
+      "cierre": {
+        "titulo": "Construye un cuerpo fuerte y resiliente",
+        "imagen": "../../assets/imagenes/articulos/ejercicio1-img2.webp",
+        "parrafos": [
+          "La constancia supera a la intensidad extrema. Empezar con sesiones breves de veinte minutos es suficiente para sentir cambios reales en pocas semanas."
+        ]
+      }
+    },
+    {
+      "id": "caminar-a-diario-el-habito-mas-subestimado",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "titulo": "El poder de caminar:",
+      "subtitulo": "Cómo una caminata diaria transforma tu salud cardiovascular y mental",
+      "imagenHero": "../../assets/imagenes/articulos/ejercicio2-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/ejercicio2-img1.webp",
+      "resumenCorto": "No necesitas correr maratones para cuidar tu corazón; caminar a paso firme reduce el estrés y activa la circulación.",
+      "resumen": "Caminar es una actividad accesible, de bajo impacto y sostenible durante toda la vida. Integrar bloques cortos de movimiento a lo largo del día combate los efectos del sedentarismo prolongado.",
+      "autor": {
+        "nombre": "Marcelo González",
+        "foto": "../../assets/imagenes/articulos/autores/marcelo-gonzalez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Por qué tu cuerpo está diseñado para caminar",
+        "imagen": "../../assets/imagenes/articulos/ejercicio2-img1.webp",
+        "parrafos": [
+          "Caminar mejora la sensibilidad a la insulina, regula la presión arterial y estimula la liberación de endorfinas sin generar desgaste articular excesivo.",
+          "Además, caminar al aire libre expone tus ojos a la luz natural, ayudando a sincronizar tu reloj biológico y mejorar la calidad del sueño nocturno."
+        ],
+        "puntosClave": [
+          "Tres caminatas de diez minutos tienen beneficios similares a una sesión continua de treinta.",
+          "Caminar después de las comidas favorece una digestión más ligera."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Ideas para sumar más pasos sin darte cuenta",
+        "introduccion": "Estrategias simples para moverte más:",
+        "lista": [
+          "Bájate una o dos paradas antes del transporte público.",
+          "Realiza tus llamadas telefónicas caminando dentro o fuera de casa.",
+          "Usa un calzado cómodo que amortigüe bien cada pisada."
+        ]
+      },
+      "cierre": {
+        "titulo": "Un paso a la vez hacia el bienestar",
+        "imagen": "../../assets/imagenes/articulos/ejercicio2-img2.webp",
+        "parrafos": [
+          "Convertir la caminata en un ritual diario te regala movimiento físico y un espacio valioso para despejar la mente."
+        ]
+      }
+    },
+    {
+      "id": "movilidad-articular-para-quienes-trabajan-sentados",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "titulo": "Pausas de movilidad:",
+      "subtitulo": "Rutina de 8 minutos para liberar cuello, espalda y caderas",
+      "imagenHero": "../../assets/imagenes/articulos/ejercicio3-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/ejercicio3-img1.webp",
+      "resumenCorto": "Pasar horas frente a la pantalla acorta los flexores de cadera y sobrecarga los hombros; devolverles movimiento alivia la rigidez.",
+      "resumen": "La rigidez muscular no aparece de un día para otro, sino por la falta de variedad postural. Con movimientos suaves y controlados puedes lubricar tus articulaciones y recuperar ligereza.",
+      "autor": {
+        "nombre": "Mariano Flores",
+        "foto": "../../assets/imagenes/articulos/autores/mariano-flores.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "El costo silencioso de permanecer inmóvil",
+        "imagen": "../../assets/imagenes/articulos/ejercicio3-img1.webp",
+        "parrafos": [
+          "Cuando mantenemos la misma postura durante horas, disminuye el flujo sanguíneo local y ciertos músculos se tensan para compensar la falta de soporte.",
+          "La movilidad activa combina estiramiento con control muscular, enseñando al sistema nervioso que es seguro ampliar el rango de movimiento."
+        ],
+        "puntosClave": [
+          "Realiza movimientos lentos acompañados de respiración profunda.",
+          "Evita rebotes bruscos o posiciones que generen dolor punzante."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Secuencia rápida para hacer junto a tu escritorio",
+        "introduccion": "Dedica un minuto a cada ejercicio:",
+        "lista": [
+          "Círculos amplios de hombros hacia atrás mientras exhalas lentamente.",
+          "Rotaciones suaves de columna sentado, girando el torso hacia cada lado.",
+          "Estiramiento de flexores de cadera dando un paso largo hacia adelante."
+        ]
+      },
+      "cierre": {
+        "titulo": "Tu cuerpo agradece cada movimiento",
+        "imagen": "../../assets/imagenes/articulos/ejercicio3-img2.webp",
+        "parrafos": [
+          "Integrar micro-pausas de movilidad durante tu jornada laboral previene molestias crónicas y renueva tu energía física."
+        ]
+      }
+    },
+    {
+      "id": "como-construir-el-habito-del-ejercicio-sin-abandonar",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "titulo": "Constancia sin extremos:",
+      "subtitulo": "Claves psicológicas y prácticas para sostener tu rutina deportiva",
+      "imagenHero": "../../assets/imagenes/articulos/ejercicio4-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/ejercicio4-img1.webp",
+      "resumenCorto": "La motivación fluctúa, pero un sistema sencillo y adaptado a tu realidad te mantiene en movimiento todo el año.",
+      "resumen": "Muchas personas abandonan el ejercicio porque intentan empezar con rutinas demasiado exigentes. Aprende a diseñar un plan realista que se adapte a tus horarios y nivel actual.",
+      "autor": {
+        "nombre": "Camila Rojas",
+        "foto": "../../assets/imagenes/articulos/autores/camila-rojas.jpg"
+      },
+      "primeraParte": {
+        "titulo": "Por qué menos es más al comenzar",
+        "imagen": "../../assets/imagenes/articulos/ejercicio4-img1.webp",
+        "parrafos": [
+          "Cuando te propones entrenar una hora diaria desde el primer día, cualquier imprevisto genera sensación de fracaso. Empezar con metas pequeñas crea confianza y adherencia.",
+          "Elegir una actividad que realmente disfrutes, ya sea bailar, nadar, andar en bicicleta o entrenar en casa, multiplica las probabilidades de mantenerla."
+        ],
+        "puntosClave": [
+          "Agenda tus sesiones de movimiento como una cita importante contigo.",
+          "Aplica la regla de los diez minutos: si no tienes ganas, haz solo diez minutos y decide después."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Ajustes que facilitan tu rutina",
+        "introduccion": "Reduce la fricción antes de entrenar:",
+        "lista": [
+          "Deja lista tu ropa y calzado deportivo la noche anterior.",
+          "Ten un plan B breve para los días con poco tiempo o poca energía.",
+          "Celebra tu constancia semanal en lugar de enfocarte solo en resultados inmediatos."
+        ]
+      },
+      "cierre": {
+        "titulo": "El mejor ejercicio es el que disfrutas",
+        "imagen": "../../assets/imagenes/articulos/ejercicio4-img2.webp",
+        "parrafos": [
+          "Moverte debe sentirse como una celebración de lo que tu cuerpo puede hacer, nunca como un castigo."
+        ]
+      }
+    },
+    {
+      "id": "respiracion-y-core-la-base-de-tu-estabilidad",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "titulo": "Fortalece tu zona media:",
+      "subtitulo": "Cómo activar el abdomen profundo y proteger tu espalda baja",
+      "imagenHero": "../../assets/imagenes/articulos/ejercicio5-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/ejercicio5-img1.webp",
+      "resumenCorto": "Un core estable actúa como un cinturón natural que transfiere fuerza y cuida tu columna en cada movimiento.",
+      "resumen": "Trabajar el abdomen va mucho más allá de hacer abdominales tradicionales. La verdadera estabilidad surge de coordinar el diafragma, el transverso abdominal y la musculatura lumbar.",
+      "autor": {
+        "nombre": "Santiago Ramírez",
+        "foto": "../../assets/imagenes/articulos/autores/santiago-ramirez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Estabilidad antes que repeticiones infinitas",
+        "imagen": "../../assets/imagenes/articulos/ejercicio5-img1.webp",
+        "parrafos": [
+          "La función principal de la musculatura central es evitar movimientos indeseados de la columna mientras tus brazos y piernas se desplazan.",
+          "Aprender a exhalar mientras activas suavemente el abdomen profundo mejora el control postural y reduce la tensión en el cuello."
+        ],
+        "puntosClave": [
+          "Mantén la respiración fluida durante los ejercicios isométricos como la plancha.",
+          "El control lento produce mejores adaptaciones que la velocidad."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Ejercicios seguros para activar tu centro",
+        "introduccion": "Movimientos efectivos sin impacto lumbar:",
+        "lista": [
+          "Ejercicio 'bicho muerto' (dead bug) alternando brazo y pierna contraria.",
+          "Plancha frontal apoyando antebrazos o rodillas según tu nivel.",
+          "Puente de glúteos para fortalecer la cadena posterior y descargar la espalda."
+        ]
+      },
+      "cierre": {
+        "titulo": "Fuerza desde el centro hacia afuera",
+        "imagen": "../../assets/imagenes/articulos/ejercicio5-img2.webp",
+        "parrafos": [
+          "Una zona media estable mejora tu equilibrio, tu rendimiento deportivo y tu comodidad en cada gesto cotidiano."
+        ]
+      }
+    },
+    {
+      "id": "recuperacion-muscular-el-entrenamiento-invisible",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "titulo": "Recuperación post-entreno:",
+      "subtitulo": "Qué hacer después de ejercitarte para evitar lesiones y fatiga",
+      "imagenHero": "../../assets/imagenes/articulos/ejercicio6-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/ejercicio6-img1.webp",
+      "resumenCorto": "El progreso físico ocurre mientras descansas y reparas tus tejidos, no únicamente durante el esfuerzo.",
+      "resumen": "Ignorar las señales de sobrecarga puede llevar al estancamiento o a lesiones evitables. Conocer los pilares de la recuperación te permite entrenar con mayor calidad y bienestar.",
+      "autor": {
+        "nombre": "Mia Barrera",
+        "foto": "../../assets/imagenes/articulos/autores/mia-barrera.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Las tres claves de una buena recuperación",
+        "imagen": "../../assets/imagenes/articulos/ejercicio6-img1.webp",
+        "parrafos": [
+          "Durante el ejercicio se producen microrroturas musculares benignas que luego se reparan haciéndose más resistentes. Para que este proceso ocurra, necesitas sueño reparador, hidratación y nutrientes adecuados.",
+          "El descanso activo, como caminar suave o hacer estiramientos ligeros, ayuda a reducir la rigidez del día siguiente."
+        ],
+        "puntosClave": [
+          "Dormir entre 7 y 8 horas potencia la regeneración muscular y hormonal.",
+          "Escuchar el dolor agudo y diferenciarlo de la fatiga muscular normal previene lesiones."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Ritual de cierre tras tu sesión",
+        "introduccion": "Dedica cinco minutos al terminar de entrenar:",
+        "lista": [
+          "Baja el ritmo gradualmente caminando suave hasta normalizar tu pulso.",
+          "Realiza respiraciones nasales profundas para activar el sistema nervioso parasimpático.",
+          "Rehidrátate y consume una comida equilibrada dentro de las horas siguientes."
+        ]
+      },
+      "cierre": {
+        "titulo": "Respetar tus tiempos te hace más fuerte",
+        "imagen": "../../assets/imagenes/articulos/ejercicio6-img2.webp",
+        "parrafos": [
+          "Equilibrar el esfuerzo con la recuperación garantiza que puedas disfrutar del movimiento durante toda tu vida."
+        ]
+      }
+    },
+    {
+      "id": "gestion-del-estres-con-respiracion-consciente",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "titulo": "Calmar la mente en minutos:",
+      "subtitulo": "Técnicas de respiración para regular el sistema nervioso en momentos de tensión",
+      "imagenHero": "../../assets/imagenes/articulos/saludmental1-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/saludmental1-img1.webp",
+      "resumenCorto": "Tu respiración es el puente directo entre el cuerpo y la mente; modificar su ritmo envía una señal inmediata de seguridad.",
+      "resumen": "Cuando enfrentamos estrés, la respiración se vuelve rápida y superficial. Aprender a alargar la exhalación activa el freno natural del sistema nervioso y devuelve claridad mental en pocos minutos.",
+      "autor": {
+        "nombre": "Ernesto Torres",
+        "foto": "../../assets/imagenes/articulos/autores/ernesto-torres.jpg"
+      },
+      "primeraParte": {
+        "titulo": "Cómo el ritmo respiratorio influye en tus emociones",
+        "imagen": "../../assets/imagenes/articulos/saludmental1-img1.webp",
+        "parrafos": [
+          "El cerebro interpreta constantemente las señales físicas del cuerpo. Cuando respiramos lento y profundo, disminuyen las pulsaciones y baja la producción de cortisol.",
+          "No necesitas un espacio silencioso ni condiciones especiales; puedes practicar estas pausas antes de una reunión o al sentir sobrecarga."
+        ],
+        "puntosClave": [
+          "Exhalar más lento de lo que inhalas estimula el nervio vago y promueve calma.",
+          "Respirar por la nariz filtra el aire y regula el ritmo cardíaco."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Tres ejercicios prácticos para tu día",
+        "introduccion": "Elige el que mejor se adapte a tu momento:",
+        "lista": [
+          "Respiración cuadrada: inhala en 4 segundos, sostén 4, exhala en 4 y pausa 4.",
+          "Suspiro fisiológico: realiza dos inhalaciones seguidas por la nariz y una exhalación larga por la boca.",
+          "Respiración abdominal: coloca una mano en el pecho y otra en el abdomen buscando mover solo la inferior."
+        ]
+      },
+      "cierre": {
+        "titulo": "Un refugio siempre disponible",
+        "imagen": "../../assets/imagenes/articulos/saludmental1-img2.webp",
+        "parrafos": [
+          "Volver a tu respiración te recuerda que siempre tienes una herramienta sencilla para recuperar el centro ante la agitación externa."
+        ]
+      }
+    },
+    {
+      "id": "higiene-del-sueno-para-un-descanso-profundo",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "titulo": "Preparar tu mente para dormir:",
+      "subtitulo": "Hábitos nocturnos que mejoran la calidad de tu descanso y tu ánimo",
+      "imagenHero": "../../assets/imagenes/articulos/saludmental2-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/saludmental2-img1.webp",
+      "resumenCorto": "Dormir bien no empieza al cerrar los ojos, sino en la forma en que desaceleras tu ritmo durante la última hora del día.",
+      "resumen": "El sueño reparador es indispensable para regular las emociones, consolidar recuerdos y mantener la estabilidad mental. Crear un ritual nocturno amable ayuda a tu cerebro a soltar las preocupaciones del día.",
+      "autor": {
+        "nombre": "Nicolás González",
+        "foto": "../../assets/imagenes/articulos/autores/nicolas-gonzalez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Por qué el cerebro necesita una transición antes de dormir",
+        "imagen": "../../assets/imagenes/articulos/saludmental2-img1.webp",
+        "parrafos": [
+          "Pasar directamente de responder mensajes o ver noticias intensas a intentar dormir mantiene la mente en estado de alerta. La luz azul de las pantallas además retrasa la liberación natural de melatonina.",
+          "Establecer una rutina repetible le indica al organismo que la jornada terminó y que es momento de descansar."
+        ],
+        "puntosClave": [
+          "Mantener horarios similares para despertar y acostarse fortalece tu ritmo circadiano.",
+          "Un ambiente fresco, oscuro y ordenado favorece fases de sueño más profundas."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Ideas para tu ritual de desconexión",
+        "introduccion": "Pequeños gestos para los últimos 45 minutos del día:",
+        "lista": [
+          "Atenúa las luces de tu hogar y prioriza lámparas cálidas.",
+          "Escribe en una libreta los pendientes de mañana para sacarlos de tu cabeza.",
+          "Lee unas páginas de un libro físico o escucha música instrumental suave."
+        ]
+      },
+      "cierre": {
+        "titulo": "Descansar bien transforma tu mañana",
+        "imagen": "../../assets/imagenes/articulos/saludmental2-img2.webp",
+        "parrafos": [
+          "Cuidar tus noches es una de las formas más efectivas de proteger tu salud emocional y afrontar cada nuevo día con mayor serenidad."
+        ]
+      }
+    },
+    {
+      "id": "poner-limites-sanos-sin-sentirte-egoista",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "titulo": "El valor de decir no:",
+      "subtitulo": "Cómo establecer límites claros para proteger tu energía emocional",
+      "imagenHero": "../../assets/imagenes/articulos/saludmental3-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/saludmental3-img1.webp",
+      "resumenCorto": "Poner límites no aleja a las personas correctas; construye vínculos más honestos, respetuosos y sostenibles.",
+      "resumen": "Aceptar compromisos por miedo a decepcionar suele generar resentimiento y agotamiento emocional. Aprender a comunicar tus necesidades con amabilidad y firmeza fortalece tu autoestima.",
+      "autor": {
+        "nombre": "Pedro Martínez",
+        "foto": "../../assets/imagenes/articulos/autores/pedro-martinez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Los límites como puente, no como muro",
+        "imagen": "../../assets/imagenes/articulos/saludmental3-img1.webp",
+        "parrafos": [
+          "Un límite sano informa a los demás hasta dónde puedes llegar sin dañarte. Lejos de ser un acto de frialdad, es una muestra de transparencia y responsabilidad afectiva.",
+          "Cuando respetas tus propios tiempos y capacidades, puedes estar verdaderamente presente en aquello a lo que sí decides decir que sí."
+        ],
+        "puntosClave": [
+          "No necesitas dar largas explicaciones ni disculparte excesivamente al declinar una invitación.",
+          "La incomodidad inicial al marcar un límite es normal y disminuye con la práctica."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Frases amables para comunicar tus límites",
+        "introduccion": "Expresiones claras y respetuosas para distintas situaciones:",
+        "lista": [
+          "'Agradezco mucho que pienses en mí, pero en este momento no puedo asumir más compromisos.'",
+          "'Necesito tomarme esta tarde para descansar; conversemos mañana con más calma.'",
+          "'Prefiero no hablar de este tema hoy, hablemos en otro momento.'"
+        ]
+      },
+      "cierre": {
+        "titulo": "Tu bienestar también es prioridad",
+        "imagen": "../../assets/imagenes/articulos/saludmental3-img2.webp",
+        "parrafos": [
+          "Cuidar tu espacio emocional te permite relacionarte desde el afecto genuino y no desde el agotamiento."
+        ]
+      }
+    },
+    {
+      "id": "autocompasion-frente-a-la-autoexigencia",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "titulo": "Hablarse con amabilidad:",
+      "subtitulo": "Cómo transformar tu diálogo interno en momentos de error o dificultad",
+      "imagenHero": "../../assets/imagenes/articulos/saludmental4-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/saludmental4-img1.webp",
+      "resumenCorto": "Tratarte con la misma comprensión que le darías a un buen amigo reduce la ansiedad y favorece el aprendizaje real.",
+      "resumen": "Muchas veces creemos que criticarnos con dureza nos impulsa a mejorar, pero la evidencia demuestra que la autocrítica severa paraliza. La autocompasión ofrece un camino más sano y resiliente.",
+      "autor": {
+        "nombre": "Juan Castro",
+        "foto": "../../assets/imagenes/articulos/autores/juan-castro.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Diferenciar autocompasión de victimismo",
+        "imagen": "../../assets/imagenes/articulos/saludmental4-img1.webp",
+        "parrafos": [
+          "Ser autocompasivo no significa ignorar responsabilidades ni rendirse; significa reconocer que equivocarse es parte compartida de la experiencia humana.",
+          "Al observar tus tropiezos sin juzgarte como persona, liberas energía mental para buscar soluciones constructivas."
+        ],
+        "puntosClave": [
+          "Observa tus pensamientos críticos como eventos mentales, no como verdades absolutas.",
+          "Recuerda que todas las personas atraviesan momentos de duda e imperfección."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Prácticas diarias de amabilidad interna",
+        "introduccion": "Ejercicios sencillos para cultivar una voz más comprensiva:",
+        "lista": [
+          "Pregúntate: '¿Qué le diría a alguien que quiero si estuviera pasando por esto?'.",
+          "Reconoce tres cosas que hiciste bien hoy, por pequeñas que parezcan.",
+          "Cambia el 'soy un desastre' por 'hoy cometí un error y puedo aprender de él'."
+        ]
+      },
+      "cierre": {
+        "titulo": "Ser tu propio aliado",
+        "imagen": "../../assets/imagenes/articulos/saludmental4-img2.webp",
+        "parrafos": [
+          "Cuando construyes un espacio interno seguro, los desafíos externos se vuelven mucho más manejables."
+        ]
+      }
+    },
+    {
+      "id": "desintoxicacion-digital-y-atencion-plena",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "titulo": "Recuperar tu atención:",
+      "subtitulo": "Pequeños acuerdos con la tecnología para reducir el ruido mental",
+      "imagenHero": "../../assets/imagenes/articulos/saludmental5-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/saludmental5-img1.webp",
+      "resumenCorto": "La sobreestimulación constante fragmenta tu concentración y eleva la sensación de urgencia; crear espacios sin pantallas devuelve claridad.",
+      "resumen": "Estar disponibles las veinticuatro horas agota nuestra capacidad de enfoque y disfrute presente. No hace falta renunciar a la tecnología, sino recuperar el control sobre cuándo y cómo la usamos.",
+      "autor": {
+        "nombre": "Hector Ramírez",
+        "foto": "../../assets/imagenes/articulos/autores/hector-ramirez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "El impacto de las interrupciones continuas",
+        "imagen": "../../assets/imagenes/articulos/saludmental5-img1.webp",
+        "parrafos": [
+          "Cada notificación interrumpe el hilo de pensamiento y obliga al cerebro a reenfocarse, generando fatiga cognitiva al final del día.",
+          "Permitirte momentos de aburrimiento o silencio sin revisar el teléfono estimula la creatividad y la calma emocional."
+        ],
+        "puntosClave": [
+          "Desactivar notificaciones no esenciales reduce drásticamente la ansiedad por revisar el móvil.",
+          "Evitar las redes sociales durante los primeros treinta minutos al despertar protege tu estado de ánimo."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Zonas y horarios libres de pantallas",
+        "introduccion": "Acuerdos sencillos para implementar en casa:",
+        "lista": [
+          "Mantener los teléfonos fuera de la mesa durante las comidas.",
+          "Cargar el celular fuera del dormitorio durante la noche.",
+          "Dedicar una tarde del fin de semana a actividades manuales o al aire libre."
+        ]
+      },
+      "cierre": {
+        "titulo": "Estar presente donde estás",
+        "imagen": "../../assets/imagenes/articulos/saludmental5-img2.webp",
+        "parrafos": [
+          "Donde pones tu atención pones tu vida. Elegir conscientemente qué consumes digitalmente es cuidar tu paz mental."
+        ]
+      }
+    },
+    {
+      "id": "journaling-o-escritura-expresiva-para-ordenar-ideas",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "titulo": "Escribir para soltar:",
+      "subtitulo": "Cómo la escritura libre ayuda a procesar emociones y aclarar pensamientos",
+      "imagenHero": "../../assets/imagenes/articulos/saludmental6-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/saludmental6-img1.webp",
+      "resumenCorto": "Pasar tus preocupaciones al papel reduce la rumiación mental y te permite observar tus emociones con perspectiva.",
+      "resumen": "Cuando los pensamientos dan vueltas sin cesar en la mente, suelen parecer más grandes y confusos. Escribir a mano durante unos minutos organiza las ideas y alivia la carga emocional.",
+      "autor": {
+        "nombre": "Sara Pérez",
+        "foto": "../../assets/imagenes/articulos/autores/sara-perez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Por qué escribir ordena el mundo interno",
+        "imagen": "../../assets/imagenes/articulos/saludmental6-img1.webp",
+        "parrafos": [
+          "El acto físico de escribir obliga a desacelerar el flujo de pensamientos y a darles estructura mediante palabras concretas.",
+          "No se trata de redactar textos perfectos ni literarios; es un espacio privado y libre de juicios donde puedes expresarte con total honestidad."
+        ],
+        "puntosClave": [
+          "Escribir a mano activa áreas cerebrales vinculadas con el procesamiento emocional.",
+          "Bastan cinco o diez minutos para notar una sensación de alivio y claridad."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Preguntas disparadoras para empezar",
+        "introduccion": "Si no sabes qué escribir, prueba completar estas frases:",
+        "lista": [
+          "'Hoy me siento agradecido por...'",
+          "'Lo que más ocupa mi mente en este momento es...'",
+          "'Una cosa pequeña que puedo soltar hoy es...'"
+        ]
+      },
+      "cierre": {
+        "titulo": "Un diálogo honesto contigo",
+        "imagen": "../../assets/imagenes/articulos/saludmental6-img2.webp",
+        "parrafos": [
+          "Tener un cuaderno personal es regalarte un espacio seguro para escucharte, comprenderte y acompañar tu propio crecimiento."
+        ]
+      }
+    },
+    {
+      "id": "cocinar-con-especias-y-hierbas-naturales",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "titulo": "Sabor sin excesos:",
+      "subtitulo": "Cómo usar hierbas y especias para realzar tus platos y cuidar tu salud",
+      "imagenHero": "../../assets/imagenes/articulos/alimentacion7-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/alimentacion7-img1.webp",
+      "resumenCorto": "Incorporar condimentos naturales aporta antioxidantes, mejora la digestión y permite reducir el uso de sal sin perder sabor.",
+      "resumen": "Las especias y hierbas aromáticas transforman preparaciones sencillas en platos llenos de matices. Además de enriquecer el aroma de tus comidas, ofrecen compuestos beneficiosos para el organismo.",
+      "autor": {
+        "nombre": "Dolores Sánchez",
+        "foto": "../../assets/imagenes/articulos/autores/dolores-sanchez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Más aroma, menos dependencia de ultraprocesados",
+        "imagen": "../../assets/imagenes/articulos/alimentacion7-img1.webp",
+        "parrafos": [
+          "Muchas veces recurrimos a salsas comerciales o exceso de sodio para dar gusto a las comidas diarias. Utilizar especias naturales educa el paladar y permite disfrutar el sabor auténtico de los ingredientes frescos.",
+          "Condimentos como el comino, el orégano, la cúrcuma o el jengibre han sido utilizados tradicionalmente no solo por su aroma, sino también por su capacidad para facilitar digestiones pesadas."
+        ],
+        "puntosClave": [
+          "Añade las hierbas frescas al final de la cocción para conservar su aroma y propiedades.",
+          "Combina cúrcuma con una pizca de pimienta negra para favorecer su absorción."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Combinaciones básicas para tu cocina",
+        "introduccion": "Mezclas sencillas que funcionan con casi cualquier preparación:",
+        "lista": [
+          "Ajo en polvo, pimentón dulce y orégano para vegetales asados o carnes.",
+          "Canela, cardamomo y jengibre para avena, infusiones o frutas horneadas.",
+          "Cilantro fresco, limón y comino para legumbres, sopas y ensaladas."
+        ]
+      },
+      "cierre": {
+        "titulo": "Disfrutar cada bocado con creatividad",
+        "imagen": "../../assets/imagenes/articulos/alimentacion7-img2.webp",
+        "parrafos": [
+          "Experimentar con aromas naturales convierte la cocina cotidiana en un espacio creativo, saludable y lleno de placer."
+        ]
+      }
+    },
+    {
+      "id": "comer-fuera-de-casa-con-tranquilidad",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "titulo": "Disfrutar fuera de casa:",
+      "subtitulo": "Cómo compartir comidas sociales sin culpa ni compensaciones",
+      "imagenHero": "../../assets/imagenes/articulos/alimentacion8-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/alimentacion8-img1.webp",
+      "resumenCorto": "Salir a comer es una experiencia social y cultural; aprender a elegir con flexibilidad te permite disfrutarla plenamente.",
+      "resumen": "Reunirse alrededor de la mesa con amigos o familia forma parte esencial del bienestar. Abandonar la idea de tener que compensar antes o después de una salida te ayuda a vivir el momento con calma.",
+      "autor": {
+        "nombre": "María Fernández",
+        "foto": "../../assets/imagenes/articulos/autores/maria-fernandez.jpg"
+      },
+      "primeraParte": {
+        "titulo": "Evita llegar con hambre extrema a las reuniones",
+        "imagen": "../../assets/imagenes/articulos/alimentacion8-img1.webp",
+        "parrafos": [
+          "Saltarse comidas previas pensando en ahorrar apetito suele provocar ansiedad al sentarse a la mesa, dificultando escuchar cuándo estamos satisfechos.",
+          "Mantener tus horarios habituales durante el día te permite elegir lo que realmente te apetece del menú desde el disfrute y no desde la urgencia."
+        ],
+        "puntosClave": [
+          "Una comida diferente no altera el equilibrio construido en el resto de tu semana.",
+          "Presta atención a la compañía y la conversación, no solo al contenido del plato."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Claves para una experiencia placentera",
+        "introduccion": "Ideas simples para mantenerte conectado contigo mismo:",
+        "lista": [
+          "Elige platos que realmente se te antojen en lugar de optar siempre por lo más restrictivo.",
+          "Come a un ritmo pausado, dejando los cubiertos sobre la mesa entre bocados.",
+          "Retoma tu rutina habitual al día siguiente sin castigos ni ayunos forzados."
+        ]
+      },
+      "cierre": {
+        "titulo": "La comida también es encuentro",
+        "imagen": "../../assets/imagenes/articulos/alimentacion8-img2.webp",
+        "parrafos": [
+          "Una alimentación verdaderamente saludable incluye la flexibilidad de compartir y celebrar sin remordimientos."
+        ]
+      }
+    },
+    {
+      "id": "ejercicios-de-equilibrio-y-coordinacion",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "titulo": "Equilibrio y estabilidad:",
+      "subtitulo": "Movimientos simples para prevenir caídas y mejorar el control corporal",
+      "imagenHero": "../../assets/imagenes/articulos/ejercicio7-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/ejercicio7-img1.webp",
+      "resumenCorto": "Entrenar el equilibrio fortalece los músculos estabilizadores y mejora la comunicación entre el cerebro y las articulaciones.",
+      "resumen": "El equilibrio es una capacidad física que se pierde rápidamente si no se practica. Dedicar unos minutos a desafíos posturales sencillos mejora tu agilidad, postura y seguridad al moverte.",
+      "autor": {
+        "nombre": "Valeria López",
+        "foto": "../../assets/imagenes/articulos/autores/valeria-lopez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "La importancia de la propiocepción en cada paso",
+        "imagen": "../../assets/imagenes/articulos/ejercicio7-img1.webp",
+        "parrafos": [
+          "La propiocepción es la capacidad del cuerpo para percibir su posición en el espacio. Trabajar sobre apoyos unilaterales activa pequeños músculos en tobillos, rodillas y caderas que rara vez se estimulan al estar sentados.",
+          "Incorporar breves ejercicios de estabilidad mejora el rendimiento en cualquier deporte y protege las articulaciones ante tropiezos cotidianos."
+        ],
+        "puntosClave": [
+          "Fijar la mirada en un punto inmóvil facilita mantener la postura al inicio.",
+          "Practicar descalzo sobre una superficie segura fortalece la musculatura del pie."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Prácticas cotidianas de equilibrio",
+        "introduccion": "Ejercicios que puedes integrar en momentos diarios:",
+        "lista": [
+          "Mantenerte sobre un solo pie durante veinte segundos mientras te cepillas los dientes.",
+          "Caminar en línea recta colocando un talón justo delante de la punta del otro pie.",
+          "Realizar elevaciones lentas de talones sosteniendo la posición arriba por dos segundos."
+        ]
+      },
+      "cierre": {
+        "titulo": "Firmeza y agilidad a cualquier edad",
+        "imagen": "../../assets/imagenes/articulos/ejercicio7-img2.webp",
+        "parrafos": [
+          "Pequeños estímulos diarios mantienen despierto tu sistema nervioso y te brindan seguridad en cada desplazamiento."
+        ]
+      }
+    },
+    {
+      "id": "entrenar-en-casa-sin-equipamiento",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "titulo": "Actívate en casa:",
+      "subtitulo": "Cómo diseñar una sesión completa usando solo tu peso corporal",
+      "imagenHero": "../../assets/imagenes/articulos/ejercicio8-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/ejercicio8-img1.webp",
+      "resumenCorto": "No necesitas máquinas complejas ni grandes espacios para entrenar fuerza, resistencia y movilidad de manera efectiva.",
+      "resumen": "Tu propio cuerpo ofrece toda la resistencia necesaria para construir fuerza y elevar tu ritmo cardíaco. Aprender a estructurar una sesión breve en casa elimina las excusas de traslado y horarios.",
+      "autor": {
+        "nombre": "Miguel Hernández",
+        "foto": "../../assets/imagenes/articulos/autores/miguel-hernandez.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Estructura básica de una rutina equilibrada",
+        "imagen": "../../assets/imagenes/articulos/ejercicio8-img1.webp",
+        "parrafos": [
+          "Una sesión efectiva en casa se divide en tres bloques: cinco minutos de movilidad articular para preparar el cuerpo, quince minutos de ejercicios globales y cinco minutos finales de vuelta a la calma.",
+          "Al trabajar varios grupos musculares al mismo tiempo, optimizas el tiempo y obtienes beneficios tanto musculares como cardiovasculares."
+        ],
+        "puntosClave": [
+          "Ajusta la velocidad de ejecución para aumentar la intensidad sin necesidad de pesas.",
+          "Asegura un espacio libre de obstáculos y buena ventilación antes de comenzar."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Circuito práctico de cuerpo completo",
+        "introduccion": "Repite esta secuencia tres veces descansando un minuto entre rondas:",
+        "lista": [
+          "12 sentadillas controladas manteniendo el pecho erguido.",
+          "10 flexiones de brazos adaptadas al suelo o a una superficie elevada.",
+          "20 segundos de marcha elevando rodillas o pasos laterales dinámicos."
+        ]
+      },
+      "cierre": {
+        "titulo": "Tu hogar como espacio de bienestar",
+        "imagen": "../../assets/imagenes/articulos/ejercicio8-img2.webp",
+        "parrafos": [
+          "La simplicidad elimina barreras. Tener una rutina corta lista en casa te permite cuidar tu cuerpo incluso en los días más ocupados."
+        ]
+      }
+    },
+    {
+      "id": "cultivar-la-gratitud-cotidiana",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "titulo": "Entrenar la mirada:",
+      "subtitulo": "Cómo la práctica de la gratitud equilibra el sesgo negativo del cerebro",
+      "imagenHero": "../../assets/imagenes/articulos/saludmental7-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/saludmental7-img1.webp",
+      "resumenCorto": "Reconocer lo que funciona bien en tu día no niega las dificultades, pero amplía tu perspectiva y reduce el desgaste emocional.",
+      "resumen": "Por evolución, el cerebro humano tiende a enfocarse más en las amenazas y problemas que en los aspectos positivos. Practicar la gratitud de forma consciente reentrena la atención hacia recursos y apoyos reales.",
+      "autor": {
+        "nombre": "Marco Klein",
+        "foto": "../../assets/imagenes/articulos/autores/marco-klein.jpeg"
+      },
+      "primeraParte": {
+        "titulo": "Gratitud realista frente al positivismo forzado",
+        "imagen": "../../assets/imagenes/articulos/saludmental7-img1.webp",
+        "parrafos": [
+          "Agradecer no significa fingir que todo es perfecto ni invalidar emociones difíciles como la tristeza o el enojo. Se trata de sostener una mirada más completa donde coexisten los retos y las cosas valiosas.",
+          "Detenerse a notar gestos cotidianos, una conversación amable o un momento de tranquilidad fortalece la resiliencia ante periodos de estrés."
+        ],
+        "puntosClave": [
+          "Ser específico al agradecer genera un impacto emocional mucho mayor que hacerlo de forma genérica.",
+          "Expresar agradecimiento hacia otras personas fortalece los vínculos sociales."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Formas sencillas de practicarla",
+        "introduccion": "Pequeños hábitos que toman menos de tres minutos:",
+        "lista": [
+          "Antes de dormir, recuerda un detalle concreto del día que te haya generado bienestar.",
+          "Envía un mensaje breve agradeciendo a alguien por un gesto reciente.",
+          "Haz una pausa al disfrutar tu bebida caliente o comida favorita para apreciarla plenamente."
+        ]
+      },
+      "cierre": {
+        "titulo": "Valorar lo cotidiano",
+        "imagen": "../../assets/imagenes/articulos/saludmental7-img2.webp",
+        "parrafos": [
+          "Cuando aprendes a reconocer lo bueno que ya habita en tus días, construyes una base emocional más serena y estable."
+        ]
+      }
+    },
+    {
+      "id": "conexion-social-y-vinculos-significativos",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "titulo": "Cuidar tus vínculos:",
+      "subtitulo": "Por qué las relaciones cercanas son un pilar fundamental de la salud emocional",
+      "imagenHero": "../../assets/imagenes/articulos/saludmental8-img1.webp",
+      "imagenCard": "../../assets/imagenes/articulos/saludmental8-img1.webp",
+      "resumenCorto": "Sentirse escuchado y acompañado amortigua el impacto del estrés diario y fortalece el sentido de pertenencia.",
+      "resumen": "En medio de rutinas aceleradas, es fácil postergar encuentros con amigos o seres queridos. Cultivar relaciones genuinas, basadas en la escucha y la presencia, nutre profundamente nuestro bienestar psicológico.",
+      "autor": {
+        "nombre": "Tatiana Toledo",
+        "foto": "../../assets/imagenes/articulos/autores/tatiana-toledo.webp"
+      },
+      "primeraParte": {
+        "titulo": "Calidad de conexión por encima de cantidad",
+        "imagen": "../../assets/imagenes/articulos/saludmental8-img1.webp",
+        "parrafos": [
+          "No hace falta tener una agenda social llena para sentir acompañamiento; contar con pocas personas con quienes puedas mostrarte tal como eres marca una diferencia enorme.",
+          "La escucha activa, sin prisa por aconsejar o interrumpir, crea espacios seguros donde las cargas compartidas pesan menos."
+        ],
+        "puntosClave": [
+          "Las interacciones cara a cara o por voz generan mayor cercanía emocional que los mensajes de texto.",
+          "Pedir apoyo cuando atraviesas un momento difícil es una muestra de confianza y valentía."
+        ]
+      },
+      "detallesExtras": {
+        "titulo": "Gestos para mantener vivos tus afectos",
+        "introduccion": "Acciones pequeñas que fortalecen la cercanía:",
+        "lista": [
+          "Programa un café o una caminata breve con un amigo al menos una vez al mes.",
+          "Manda una nota de voz espontánea cuando alguien venga a tu mente.",
+          "Practica escuchar con atención plena guardando el teléfono durante las conversaciones."
+        ]
+      },
+      "cierre": {
+        "titulo": "Crecer en compañía",
+        "imagen": "../../assets/imagenes/articulos/saludmental8-img2.webp",
+        "parrafos": [
+          "Invertir tiempo en tus relaciones más valiosas es construir una red de apoyo y alegría que sostiene tu bienestar a lo largo de la vida."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "contactos": [
+    {
+      "id": "nutricion-1",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "nombre": "Lic. Sofía Castellanos",
+      "especialidad": "Nutrición Clínica y Conducta Alimentaria",
+      "foto": "assets/imagenes/profesionales/alimentacion/sofia-castellanos.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Nutrición clínica con enfoque no pesocentrista. Acompañamiento para reconstruir una relación sana y sin culpa con la comida.",
+      "biografia": "Especialista en nutrición integral con más de 8 años acompañando a jóvenes y adultos a sanar su vínculo con la alimentación, dejando atrás las dietas restrictivas y la culpa alimentaria.",
+      "trayectoria": [
+        "Licenciatura en Nutrición y Dietética — Universidad Mayor de San Andrés.",
+        "Posgrado en Trastornos de la Conducta Alimentaria y Alimentación Intuitiva.",
+        "Más de 8 años de experiencia en consulta clínica privada y talleres de educación nutricional."
+      ],
+      "enfoque": "Trabajo basado en evidencia científica, escucha activa y respeto corporal, adaptado a los horarios y contexto real de cada paciente.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000001",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "ejercicio-1",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "nombre": "Lic. Diego Morales",
+      "especialidad": "Fisioterapia y Readaptación Física",
+      "foto": "assets/imagenes/profesionales/ejercicio/diego-morales.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Fisioterapeuta y entrenador especializado en readaptación física, manejo del estrés corporal y movimiento consciente.",
+      "biografia": "Fisioterapeuta dedicado a transformar el entrenamiento de fuerza en una herramienta de regulación física y mental, priorizando la salud articular y la sostenibilidad.",
+      "trayectoria": [
+        "Licenciatura en Fisioterapia y Kinesiología.",
+        "Certificación en Entrenamiento de Fuerza y Readaptación Funcional.",
+        "Coordinador de programas de movimiento consciente y prevención de lesiones."
+      ],
+      "enfoque": "Planes progresivos libres de exigencias extremas, enfocados en recuperar energía, movilidad y confianza en el propio cuerpo.",
+      "modalidad": "Presencial",
+      "telefono": "+59170000003",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "salud-mental-1",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "nombre": "Mtro. Andrés Villarroel",
+      "especialidad": "Psicología Clínica y Regulación Emocional",
+      "foto": "assets/imagenes/profesionales/salud-mental/andres-villaroel.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Psicoterapia cognitivo-conductual enfocada en ansiedad laboral, agotamiento mental (burnout) y regulación emocional.",
+      "biografia": "Psicólogo clínico especializado en acompañar procesos de ansiedad, estrés crónico y transiciones vitales en adultos jóvenes.",
+      "trayectoria": [
+        "Licenciatura en Psicología Clínica.",
+        "Maestría en Terapia Cognitivo-Conductual y Terapias Contextuales.",
+        "Experiencia en atención individual, intervención en crisis y programas de salud mental comunitaria."
+      ],
+      "enfoque": "Espacio confidencial, práctico y libre de juicios para comprender el origen del malestar y construir herramientas concretas de autocuidado.",
+      "modalidad": "En línea y presencial",
+      "telefono": "+59170000005",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "nutricion-2",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "nombre": "Lic. Alejandro Mendoza",
+      "especialidad": "Nutrición Deportiva y Rendimiento",
+      "foto": "assets/imagenes/profesionales/alimentacion/alejandro-mendoza.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Planificación alimentaria para personas activas y deportistas que buscan mejorar su energía, recuperación y composición física sin restricciones extremas.",
+      "biografia": "Nutricionista especializado en fisiología del ejercicio con 7 años de trayectoria asesorando tanto a corredores recreativos como a atletas de distintas disciplinas.",
+      "trayectoria": [
+        "Licenciatura en Nutrición y Dietética — Universidad Católica Boliviana.",
+        "Certificación Internacional en Cineantropometría ISAK Nivel 2.",
+        "Especialización en Nutrición Aplicada al Deporte y Suplementación Basada en Evidencia."
+      ],
+      "enfoque": "Adaptación nutricional práctica según las cargas de entrenamiento, priorizando alimentos accesibles y sostenibilidad a largo plazo.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000002",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "nutricion-3",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "nombre": "Dra. Valeria Quispe",
+      "especialidad": "Salud Digestiva y Microbiota Intestinal",
+      "foto": "assets/imagenes/profesionales/alimentacion/valeria-quispe.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Abordaje nutricional para malestares gastrointestinales, intolerancias alimentarias y equilibrio de la microbiota con protocolos graduales.",
+      "biografia": "Médica nutrióloga dedicada al estudio del eje intestino-cerebro y al alivio de síntomas digestivos crónicos mediante estrategias alimentarias personalizadas.",
+      "trayectoria": [
+        "Doctorado en Medicina y Cirugía — Universidad Mayor de San Andrés.",
+        "Maestría en Nutrición Clínica y Patologías Digestivas.",
+        "6 años de práctica clínica enfocada en síndrome de intestino irritable y salud intestinal."
+      ],
+      "enfoque": "Identificación cuidadosa de detonantes digestivos evitando eliminaciones innecesarias para preservar la diversidad alimentaria.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000003",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "nutricion-4",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "nombre": "Lic. Camila Torrico",
+      "especialidad": "Nutrición Basada en Plantas y Vegetariana",
+      "foto": "assets/imagenes/profesionales/alimentacion/camila-torrico.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Asesoría nutricional completa para transiciones hacia dietas vegetarianas o veganas equilibradas, seguras y llenas de sabor.",
+      "biografia": "Nutricionista clínica apasionada por la cocina cotidiana y la educación alimentaria para familias y jóvenes que eligen patrones basados en plantas.",
+      "trayectoria": [
+        "Licenciatura en Nutrición y Dietética — Universidad Privada del Valle.",
+        "Diplomado en Alimentación Vegetariana y Vegana en todas las Etapas de la Vida.",
+        "5 años facilitando talleres de cocina saludable y consultas personalizadas."
+      ],
+      "enfoque": "Planificación sencilla centrada en biodisponibilidad de nutrientes clave como hierro, vitamina B12, calcio y proteínas vegetales.",
+      "modalidad": "En línea",
+      "telefono": "+59170000004",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "nutricion-5",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "nombre": "Lic. Diego Arandia",
+      "especialidad": "Educación Alimentaria y Hábitos Familiares",
+      "foto": "assets/imagenes/profesionales/alimentacion/diego-arandia.webp",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Acompañamiento práctico para organizar las comidas del hogar, mejorar la variedad en la mesa y fomentar hábitos saludables sin conflictos.",
+      "biografia": "Especialista en nutrición comunitaria y familiar con 9 años ayudando a hogares con poco tiempo a estructurar menús nutritivos y económicos.",
+      "trayectoria": [
+        "Licenciatura en Nutrición y Dietética — Universidad Mayor de San Simón.",
+        "Posgrado en Promoción de la Salud y Educación Alimentaria.",
+        "Consultor en programas de bienestar corporativo y nutrición familiar."
+      ],
+      "enfoque": "Soluciones realistas adaptadas al presupuesto familiar, productos locales de temporada y rutinas laborales exigentes.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000005",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "nutricion-6",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "nombre": "Dra. Mariana Paredes",
+      "especialidad": "Nutrición Endocrinológica y Salud Hormonal",
+      "foto": "assets/imagenes/profesionales/alimentacion/mariana-paredes.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Manejo nutricional integral para resistencia a la insulina, salud tiroidea y equilibrio metabólico desde una mirada empática.",
+      "biografia": "Especialista en endocrinología y nutrición con amplia experiencia acompañando a mujeres y hombres en el cuidado de su salud hormonal.",
+      "trayectoria": [
+        "Médica Cirujana con especialidad en Nutrición Clínica.",
+        "Posgrado en Endocrinología Ginecológica y Metabolismo.",
+        "Más de 10 años en consulta externa y atención multidisciplinaria."
+      ],
+      "enfoque": "Estabilización glucémica y hormonal mediante combinaciones de alimentos saciantes, descanso adecuado y manejo del estrés.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000006",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "nutricion-7",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "nombre": "Lic. Rodrigo Santillán",
+      "especialidad": "Nutrición Preventiva y Salud Cardiovascular",
+      "foto": "assets/imagenes/profesionales/alimentacion/rodrigo-santillan.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Estrategias alimentarias para cuidar la presión arterial, el perfil lipídico y la vitalidad a largo plazo sin dietas insípidas.",
+      "biografia": "Nutricionista clínico enfocado en prevención cardiometabólica y mejora progresiva de marcadores bioquímicos a través de la alimentación cotidiana.",
+      "trayectoria": [
+        "Licenciatura en Nutrición y Dietética — Universidad Mayor de San Andrés.",
+        "Diplomado en Prevención y Rehabilitación Cardiovascular.",
+        "7 años de experiencia en clínicas de atención integral."
+      ],
+      "enfoque": "Cambios graduales basados en alimentos frescos, grasas cardioprotectoras y reducción amable de ultraprocesados.",
+      "modalidad": "Presencial",
+      "telefono": "+59170000007",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "nutricion-8",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "nombre": "Lic. Paula Montaño",
+      "especialidad": "Alimentación Consciente y Manejo de Ansiedad",
+      "foto": "assets/imagenes/profesionales/alimentacion/paula-montano.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Herramientas de mindful eating para diferenciar el hambre física del hambre emocional y disfrutar la comida con calma.",
+      "biografia": "Nutricionista certificada en alimentación consciente con 6 años trabajando junto a personas que experimentan picoteo por estrés o culpa post-comida.",
+      "trayectoria": [
+        "Licenciatura en Nutrición Humana — Universidad Católica Boliviana.",
+        "Formación en Mindful Eating y Psicología de la Alimentación.",
+        "Facilitadora de grupos de apoyo para relación saludable con el cuerpo."
+      ],
+      "enfoque": "Acompañamiento libre de juicios que integra señales internas de saciedad, gestión emocional y flexibilidad diaria.",
+      "modalidad": "En línea",
+      "telefono": "+59170000008",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "nutricion-9",
+      "categoria": "alimentacion",
+      "categoriaNombre": "Alimentación",
+      "nombre": "Lic. Javier Loayza",
+      "especialidad": "Nutrición en Adulto Mayor y Longevidad Saludable",
+      "foto": "assets/imagenes/profesionales/alimentacion/javier-loayza.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Cuidado nutricional orientado a preservar la masa muscular, la fuerza y el apetito en etapas maduras de la vida.",
+      "biografia": "Especialista en nutrición geriátrica dedicado a promover la autonomía física y el bienestar digestivo en personas mayores.",
+      "trayectoria": [
+        "Licenciatura en Nutrición y Dietética — Universidad Mayor de San Andrés.",
+        "Especialización en Nutrición Geriátrica y Prevención de Sarcopenia.",
+        "8 años de experiencia en atención domiciliaria y consulta privada."
+      ],
+      "enfoque": "Planes adaptados a las preferencias tradicionales del paciente, asegurando un aporte óptimo de proteínas y micronutrientes.",
+      "modalidad": "Presencial y domiciliaria",
+      "telefono": "+59170000009",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "ejercicio-2",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "nombre": "Lic. Mateo Valdivia",
+      "especialidad": "Entrenamiento Funcional y Fuerza Preventiva",
+      "foto": "assets/imagenes/profesionales/ejercicio/mateo-valdivia.webp",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Programas de fuerza progresiva para ganar estabilidad, proteger articulaciones y mejorar el rendimiento en la vida diaria.",
+      "biografia": "Licenciado en Ciencias de la Actividad Física con 8 años diseñando rutinas seguras para principiantes y personas que retoman el movimiento.",
+      "trayectoria": [
+        "Licenciatura en Ciencias de la Actividad Física y el Deporte.",
+        "Certificación en Entrenamiento Funcional y Prevención de Lesiones.",
+        "8 años como entrenador personal y coordinador de acondicionamiento físico."
+      ],
+      "enfoque": "Prioridad en la técnica, progresión individualizada y construcción de hábitos sostenibles sin agotamiento extremo.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000010",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "ejercicio-3",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "nombre": "Lic. Daniela Céspedes",
+      "especialidad": "Fisioterapia y Readaptación Motriz",
+      "foto": "assets/imagenes/profesionales/ejercicio/daniela-cespedes.jpg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Acompañamiento kinésico para volver a entrenar después de lesiones o molestias lumbares y cervicales con total seguridad.",
+      "biografia": "Fisioterapeuta y kinesióloga especializada en movimiento terapéutico con 9 años ayudando a pacientes a recuperar confianza corporal.",
+      "trayectoria": [
+        "Licenciatura en Fisioterapia y Kinesiología — Universidad Mayor de San Andrés.",
+        "Posgrado en Rehabilitación Musculoesquelética y Terapia Manual.",
+        "9 años en centros de rehabilitación deportiva y consulta privada."
+      ],
+      "enfoque": "Evaluación biomecánica detallada para fortalecer zonas vulnerables y eliminar el miedo al movimiento.",
+      "modalidad": "Presencial",
+      "telefono": "+59170000011",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "ejercicio-4",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "nombre": "Prof. Andrés Villarroel",
+      "especialidad": "Movilidad Articular y Salud Postural",
+      "foto": "assets/imagenes/profesionales/ejercicio/andres-villarroel.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Rutinas enfocadas en liberar rigidez provocada por el trabajo de oficina, mejorando flexibilidad activa y control corporal.",
+      "biografia": "Instructor de movilidad y control motor con 6 años asesorando a profesionales sedentarios y deportistas amateur.",
+      "trayectoria": [
+        "Profesorado en Educación Física y Salud Postural.",
+        "Certificación en Sistemas de Movilidad Articular Funcional.",
+        "Facilitador de programas de pausas activas empresariales."
+      ],
+      "enfoque": "Sesiones breves y efectivas que integran respiración, descompresión articular y fortalecimiento postural.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000012",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "ejercicio-5",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "nombre": "Inst. Luciana Zambrana",
+      "especialidad": "Yoga Terapéutico y Conciencia Corporal",
+      "foto": "assets/imagenes/profesionales/ejercicio/luciana-zambrana.jpg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Práctica física adaptada para mejorar equilibrio, fuerza isométrica y regulación del estrés a través del movimiento consciente.",
+      "biografia": "Instructora certificada de yoga restaurativo y vinyasa con 7 años guiando clases personalizadas para todos los niveles de flexibilidad.",
+      "trayectoria": [
+        "Formación Internacional de Profesores de Yoga (500 horas).",
+        "Especialización en Yoga Adaptado para Dolor de Espalda y Estrés.",
+        "7 años impartiendo sesiones individuales y grupales."
+      ],
+      "enfoque": "Respeto absoluto por los límites anatómicos de cada persona, utilizando apoyos y variantes accesibles.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000013",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "ejercicio-6",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "nombre": "Lic. Sebastián Alarcón",
+      "especialidad": "Atletismo, Running y Resistencia Cardiovascular",
+      "foto": "assets/imagenes/profesionales/ejercicio/sebastian-alarcon.webp",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Planificación progresiva para iniciarse en la caminata rápida o carrera continua sin sobrecargas ni lesiones por impacto.",
+      "biografia": "Entrenador de resistencia y corredor de montaña con 8 años preparando a principiantes para sus primeros 5K y 10K de forma saludable.",
+      "trayectoria": [
+        "Licenciatura en Educación Física y Entrenamiento Deportivo.",
+        "Certificación en Técnica de Carrera y Prevención de Lesiones en Corredores.",
+        "8 años dirigiendo grupos de entrenamiento al aire libre."
+      ],
+      "enfoque": "Combinación inteligente de trabajo aeróbico suave, técnica de pisada y fortalecimiento complementario.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000014",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "ejercicio-7",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "nombre": "Lic. Natalia Bustillos",
+      "especialidad": "Pilates Clínico y Fortalecimiento de Core",
+      "foto": "assets/imagenes/profesionales/ejercicio/natalia-bustillos.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Entrenamiento de bajo impacto centrado en la estabilidad lumbar, el suelo pélvico y la coordinación respiratoria.",
+      "biografia": "Kinesióloga e instructora de Pilates Mat y Reformer con 7 años acompañando procesos de fortalecimiento postparto y cuidado de columna.",
+      "trayectoria": [
+        "Licenciatura en Kinesiología y Fisioterapia.",
+        "Certificación Integral en Pilates Terapéutico y Salud Pélvica.",
+        "7 años en estudios de movimiento consciente y atención clínica."
+      ],
+      "enfoque": "Movimientos precisos y controlados que desarrollan fuerza profunda desde el centro del cuerpo.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000015",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "ejercicio-8",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "nombre": "Lic. Gabriel Peñaranda",
+      "especialidad": "Actividad Física en Adultos Mayores y Equilibrio",
+      "foto": "assets/imagenes/profesionales/ejercicio/gabriel-penaranda.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Sesiones seguras para mantener fuerza funcional, coordinación, densidad ósea y confianza al caminar en adultos mayores.",
+      "biografia": "Especialista en gerontomotricidad con 10 años promoviendo el envejecimiento activo y la independencia física.",
+      "trayectoria": [
+        "Licenciatura en Ciencias de la Actividad Física.",
+        "Posgrado en Ejercicio Físico para Adultos Mayores y Poblaciones Especiales.",
+        "10 años de experiencia en programas comunitarios y atención individual."
+      ],
+      "enfoque": "Entrenamiento cálido, paciente y progresivo enfocado en mejorar la calidad de vida cotidiana.",
+      "modalidad": "Presencial y domiciliaria",
+      "telefono": "+59170000016",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "ejercicio-9",
+      "categoria": "ejercicio",
+      "categoriaNombre": "Ejercicio",
+      "nombre": "Prof. Carolina Sucre",
+      "especialidad": "Acondicionamiento en Casa sin Equipamiento",
+      "foto": "assets/imagenes/profesionales/ejercicio/carolina-sucre.jpg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Rutinas dinámicas de 20 a 30 minutos diseñadas para entrenar desde el hogar usando exclusivamente el peso corporal.",
+      "biografia": "Entrenadora personal especializada en adherencia al ejercicio para personas con agendas apretadas o que prefieren entrenar en casa.",
+      "trayectoria": [
+        "Profesorado Superior en Educación Física y Fitness.",
+        "Certificación en Entrenamiento con Peso Corporal y Calistenia Básica.",
+        "6 años asesorando alumnos de manera virtual en toda Latinoamérica."
+      ],
+      "enfoque": "Simplicidad y constancia mediante sesiones cortas, adaptables al espacio y nivel de energía de cada día.",
+      "modalidad": "En línea",
+      "telefono": "+59170000017",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "salud-mental-2",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "nombre": "Lic. Lorena Maldonado ",
+      "especialidad": "Psicología Clínica y Manejo del Estrés",
+      "foto": "assets/imagenes/profesionales/salud-mental/lorena-maldonado.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Espacio terapéutico para abordar agotamiento emocional, autoexigencia y aprender a descansar sin culpa.",
+      "biografia": "Psicóloga clínica con 9 años de experiencia acompañando a adultos jóvenes en la prevención del burnout y el desarrollo de hábitos emocionales sanos.",
+      "trayectoria": [
+        "Licenciatura en Psicología — Universidad Católica Boliviana.",
+        "Posgrado en Terapias Contextuales y Regulación Emocional.",
+        "9 años en consulta clínica privada y talleres de salud mental preventiva."
+      ],
+      "enfoque": "Acompañamiento cálido, práctico y basado en evidencia para construir límites saludables y autocompasión.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000018",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "salud-mental-3",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "nombre": "Lic. Fernando Antezana",
+      "especialidad": "Terapia Cognitivo-Conductual y Ansiedad",
+      "foto": "assets/imagenes/profesionales/salud-mental/fernando-antezana.jpg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Herramientas concretas para comprender y regular pensamientos rumiativos, preocupación constante y ataques de ansiedad.",
+      "biografia": "Psicólogo clínico especializado en trastornos de ansiedad con 8 años ayudando a pacientes a recuperar tranquilidad y claridad mental.",
+      "trayectoria": [
+        "Licenciatura en Psicología — Universidad Mayor de San Andrés.",
+        "Maestría en Terapia Cognitivo-Conductual.",
+        "8 años de atención psicoterapéutica individual en consultorio."
+      ],
+      "enfoque": "Trabajo colaborativo y estructurado orientado a desarrollar recursos prácticos aplicables en la vida cotidiana.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000019",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "salud-mental-4",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "nombre": "Dra. Patricia Salinas",
+      "especialidad": "Psiquiatría Integral y Trastornos del Sueño",
+      "foto": "assets/imagenes/profesionales/salud-mental/patricia-salinas.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Evaluación médica empática para insomnio crónico, agotamiento severo y desequilibrios del estado de ánimo.",
+      "biografia": "Médica psiquiatra con 11 años de trayectoria promoviendo un enfoque integral que combina higiene del sueño, psicoterapia y soporte médico cuando es necesario.",
+      "trayectoria": [
+        "Doctorado en Medicina — Universidad Mayor de San Simón.",
+        "Especialidad en Psiquiatría y Medicina del Sueño.",
+        "11 años de experiencia hospitalaria y en consulta privada."
+      ],
+      "enfoque": "Atención respetuosa, sin estigmas y centrada en restaurar el equilibrio neurobiológico y emocional del paciente.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000020",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "salud-mental-5",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "nombre": "Lic. Gabriela Orellana",
+      "especialidad": "Autoestima, Vínculos y Límites Personales",
+      "foto": "assets/imagenes/profesionales/salud-mental/gabriela-orellana.jpg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Proceso terapéutico para fortalecer la seguridad personal, mejorar la comunicación afectiva y sanar dinámicas relacionales.",
+      "biografia": "Psicóloga relacional con 7 años acompañando procesos de autoconocimiento, duelos afectivos y construcción de relaciones sanas.",
+      "trayectoria": [
+        "Licenciatura en Psicología — Universidad Privada Boliviana.",
+        "Posgrado en Psicoterapia Sistémica y Vínculos Afectivos.",
+        "7 años de experiencia en terapia individual y de pareja."
+      ],
+      "enfoque": "Escucha empática libre de juicios para identificar patrones relacionales y fomentar decisiones alineadas con los propios valores.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000021",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "salud-mental-6",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "nombre": "Lic. Mauricio Vargas",
+      "especialidad": "Mindfulness y Reducción de Estrés Basada en Atención Plena",
+      "foto": "assets/imagenes/profesionales/salud-mental/mauricio-vargas.webp",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Entrenamiento en atención plena y regulación somática para disminuir la reactividad emocional y la sobrecarga digital.",
+      "biografia": "Psicólogo e instructor certificado en programas MBSR con 6 años enseñando prácticas contemplativas laicas y accesibles.",
+      "trayectoria": [
+        "Licenciatura en Psicología Clínica.",
+        "Certificación en Reducción de Estrés Basada en Mindfulness (MBSR).",
+        "Facilitador de grupos de regulación emocional y bienestar laboral."
+      ],
+      "enfoque": "Prácticas breves y realistas para cultivar presencia en medio de jornadas exigentes sin necesidad de aislarse.",
+      "modalidad": "En línea",
+      "telefono": "+59170000022",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "salud-mental-7",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "nombre": "Lic. Valeria Roca",
+      "especialidad": "Acompañamiento en Duelos y Transiciones Vitales",
+      "foto": "assets/imagenes/profesionales/salud-mental/valeria-roca.jpg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Sostén emocional respetuoso ante pérdidas, cambios de ciudad, crisis vocacionales o etapas de incertidumbre.",
+      "biografia": "Psicóloga humanista con 10 años acompañando procesos de cambio profundo con sensibilidad, paciencia y calidez humana.",
+      "trayectoria": [
+        "Licenciatura en Psicología — Universidad Católica Boliviana.",
+        "Especialización en Tanatología y Acompañamiento en Duelos.",
+        "10 años de práctica clínica individual y grupos de apoyo."
+      ],
+      "enfoque": "Respeto por los tiempos singulares de cada historia, brindando un espacio seguro para elaborar emociones difíciles.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000023",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "salud-mental-8",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "nombre": "Lic. Esteban Miranda",
+      "especialidad": "Psicología Laboral y Prevención del Burnout",
+      "foto": "assets/imagenes/profesionales/salud-mental/esteban-miranda.webp",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Apoyo psicológico para equilibrar la vida profesional y personal, gestionar presión laboral y recuperar motivación.",
+      "biografia": "Psicólogo organizacional y clínico con 8 años asesorando a profesionales independientes y equipos en salud mental ocupacional.",
+      "trayectoria": [
+        "Licenciatura en Psicología — Universidad Mayor de San Andrés.",
+        "Maestría en Salud Ocupacional y Factores Psicosociales.",
+        "8 años combinando consulta individual y consultoría de bienestar."
+      ],
+      "enfoque": "Estrategias prácticas de desconexión digital, gestión del tiempo y redefinición saludable del éxito personal.",
+      "modalidad": "En línea",
+      "telefono": "+59170000024",
+      "textoBoton": "Contactar"
+    },
+    {
+      "id": "salud-mental-9",
+      "categoria": "salud-mental",
+      "categoriaNombre": "Salud Mental",
+      "nombre": "Lic. Claudia Zabaleta",
+      "especialidad": "Terapia de Aceptación y Compromiso (ACT)",
+      "foto": "assets/imagenes/profesionales/salud-mental/claudia-zabaleta.jpeg",
+      "imagenHero": "assets/imagenes/apoyo.jpg",
+      "descripcion": "Acompañamiento para desarrollar flexibilidad psicológica, soltar la lucha contra pensamientos difíciles y avanzar hacia lo que importa.",
+      "biografia": "Psicóloga clínica con 7 años de experiencia trabajando con jóvenes y adultos en procesos de claridad personal y bienestar emocional.",
+      "trayectoria": [
+        "Licenciatura en Psicología Clínica.",
+        "Formación Avanzada en Terapia de Aceptación y Compromiso (ACT).",
+        "7 años en atención psicoterapéutica privada."
+      ],
+      "enfoque": "Integración de aceptación emocional y acción comprometida con los valores personales de cada consultante.",
+      "modalidad": "Presencial y en línea",
+      "telefono": "+59170000025",
+      "textoBoton": "Contactar"
+    }
+  ]
+}
