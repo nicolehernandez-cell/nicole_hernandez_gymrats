@@ -64,6 +64,24 @@ function resolverRuta(ruta, prefijoRaiz) {
     return `${prefijoRaiz}${rutaLimpia}`;
 }
 
+function obtenerEnlaceWhatsApp(contacto) {
+    if (contacto.soloLlamada) {
+        return `tel:${contacto.telefono}`;
+    }
+
+    const valorCrudo = String(contacto.whatsapp || contacto.telefono || "").trim();
+    if (valorCrudo.startsWith("http")) {
+        return valorCrudo;
+    }
+
+    const numeroLimpio = valorCrudo.replace(/\D/g, "");
+    const mensaje = encodeURIComponent(
+        contacto.mensajeWhatsapp || `Hola ${contacto.nombre}, encontré tu contacto en Punto Cero y me gustaría recibir orientación.`
+    );
+
+    return `https://wa.me/${numeroLimpio}?text=${mensaje}`;
+}
+
 function renderizarListaArticulos(articulos, prefijoRaiz) {
     const categorias = ["alimentacion", "ejercicio", "salud-mental"];
 
@@ -203,16 +221,19 @@ function renderizarDirectorio(contactos) {
         const filtrados = contactos.filter(item => item.categoria === cat);
 
         if (filtrados.length > 0 && grid) {
-            grid.innerHTML = filtrados.map(contacto => `
-                <article class="contacto-card">
-                    <h3>${contacto.nombre}</h3>
-                    <p>${contacto.descripcion}</p>
-                    <div class="contacto-card-acciones">
-                        <a href="tel:${contacto.telefono}" class="btn btn-primary">${contacto.textoBoton || "Contactar"}</a>
-                        <a href="profesional/index.html?id=${contacto.id}" class="btn btn-dark">Más información</a>
-                    </div>
-                </article>
-            `).join("");
+            grid.innerHTML = filtrados.map(contacto => {
+                const atributosExternos = contacto.soloLlamada ? "" : 'target="_blank" rel="noopener noreferrer"';
+                return `
+                    <article class="contacto-card">
+                        <h3>${contacto.nombre}</h3>
+                        <p>${contacto.descripcion}</p>
+                        <div class="contacto-card-acciones">
+                            <a href="${obtenerEnlaceWhatsApp(contacto)}" ${atributosExternos} class="btn btn-primary">${contacto.textoBoton || "Contactar"}</a>
+                            <a href="profesional/index.html?id=${contacto.id}" class="btn btn-dark">Más información</a>
+                        </div>
+                    </article>
+                `;
+            }).join("");
         }
     });
 }
@@ -241,6 +262,13 @@ function renderizarDetalleProfesional(profesional, prefijoRaiz) {
     document.getElementById("profesional-modalidad").textContent = profesional.modalidad || "";
 
     const btnContactar = document.getElementById("profesional-btn-contactar");
-    btnContactar.href = `tel:${profesional.telefono}`;
+    btnContactar.href = obtenerEnlaceWhatsApp(profesional);
+    if (profesional.soloLlamada) {
+        btnContactar.removeAttribute("target");
+        btnContactar.removeAttribute("rel");
+    } else {
+        btnContactar.target = "_blank";
+        btnContactar.rel = "noopener noreferrer";
+    }
     btnContactar.textContent = profesional.textoBoton || "Contactar";
 }

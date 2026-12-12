@@ -101,45 +101,78 @@ a {
    HEADER Y NAVEGACIÓN
 ===================================================== */
 .site-header {
-    display: flex;
-    flex-direction: right;
-    width: 100%;
-    max-width: 1280px;
-    min-height: 113px;
-    margin: 0 auto;
-    padding: var(--s24) var(--s40);
-    justify-content: space-between;
-    align-items: center;
-    gap: var(--s32);
-}
-
-.site-logo,
-.site-header h1 {
-    font-family: var(--font-titulo);
-    font-size: 1.5rem;
-    font-weight: 700;
+    box-sizing: border-box;
     color: var(--white);
+    border-radius: 999px;
+    padding: 12px 32px;
+    width: calc(100% - 48px);
+    max-width: 1200px;
+    margin: 24px auto 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    box-shadow: 0 10px 25px rgba(26, 61, 92, 0.14);
 }
 
+/* Mantiene los enlaces del menú en una sola fila horizontal */
 .main-menu {
     display: flex;
+    flex-direction: row;
     align-items: center;
-    gap: var(--s32);
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-.menu-item a {
-    font-size: 0.95rem;
-    font-weight: 500;
+.main-menu .menu-item {
+    margin: 0;
+}
+
+/* Botones de navegación con texto azul oscuro */
+.main-menu a {
+    display: inline-block;
     color: var(--white);
-    transition: opacity 0.2s ease;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-.menu-item a:hover,
-.menu-item a[aria-current="page"] {
+.main-menu a:hover,
+.main-menu a[aria-current="page"] {
+    background-color: var(--black-blue);
+    color: var(--white);
+}
+
+/* Logo "Punto Cero" a la derecha (aplica tanto al h1 del inicio como al enlace interno) */
+.site-header h1,
+.site-header .site-logo {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1.25rem;
     font-weight: 700;
-    opacity: 0.8;
-    color: var(--black-blue);
-    text-decoration:underline;
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* Adaptación en pantallas pequeñas */
+@media (max-width: 820px) {
+    .site-header {
+        border-radius: 28px;
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px 20px;
+    }
+
+    .main-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 }
 
 /* =====================================================
